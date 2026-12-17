@@ -1,0 +1,141 @@
+[
+  {
+    "id": 500,
+    "name": "ArditeChicken",
+    "enabled": true,
+    "texture": "ArditeChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotArdite"
+    },
+    "bgColor": "0xDC3E00",
+    "fgColor": "0xFFB20B",
+    "spawnType": "NONE",
+    "parent1": "BlazeChicken",
+    "parent2": "MagmaChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 500
+      }
+    ]
+  },
+  {
+    "id": 501,
+    "name": "CobaltChicken",
+    "enabled": true,
+    "texture": "CobaltChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotCobalt"
+    },
+    "bgColor": "0x0C5ABE",
+    "fgColor": "0x3D94F1",
+    "spawnType": "NONE",
+    "parent1": "NetherwartChicken",
+    "parent2": "GhastChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 501
+      }
+    ]
+  },
+  {
+    "id": 502,
+    "name": "ManyullynChicken",
+    "enabled": true,
+    "texture": "ManyullynChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotManyullyn"
+    },
+    "bgColor": "0x652E87",
+    "fgColor": "0xBC8FE7",
+    "spawnType": "NONE",
+    "parent1": "ArditeChicken",
+    "parent2": "CobaltChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 502
+      }
+    ]
+  },
+  {
+    "id": 503,
+    "name": "PigIronChicken",
+    "enabled": true,
+    "texture": "PigIronChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotPigIron"
+    },
+    "bgColor": "0xE6B8B8",
+    "fgColor": "0xDBA9A9",
+    "spawnType": "NONE",
+    "parent1": "ArditeChicken",
+    "parent2": "IronChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 503
+      }
+    ]
+  },
+  {
+    "id": 504,
+    "name": "BloodSlimeChicken",
+    "enabled": true,
+    "texture": "BloodSlimeChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "TConstruct:strangeFood",
+      "meta": 1
+    },
+    "bgColor": "0xC50616",
+    "fgColor": "0xEE0316",
+    "spawnType": "NONE",
+    "parent1": "SlimeChicken",
+    "parent2": "RedChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 504
+      }
+    ]
+  },
+  {
+    "id": 505,
+    "name": "BlueSlimeChicken",
+    "enabled": true,
+    "texture": "BlueSlimeChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "TConstruct:strangeFood"
+    },
+    "bgColor": "0x67B4C4",
+    "fgColor": "0x30717F",
+    "spawnType": "NONE",
+    "parent1": "SlimeChicken",
+    "parent2": "BlueChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 505
+      }
+    ]
+  }
+]

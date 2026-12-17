@@ -1,0 +1,22 @@
+filename = 'PortalGun-4.0.0-beta-6-fix-1.jar'
+name = 'Portal Gun'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.7.10' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'PortalGun-4.0.0-beta-6-fix-1.jar'
+
+[download]
+hash = '6d12fbb5c8bc1acfffea96b896bae74619e26534'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 2480016
+project-id = 229084
+
+[[x-prismlauncher-dependencies]]
+addonId = '229060'
+type = 'REQUIRED'

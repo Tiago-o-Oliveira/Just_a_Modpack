@@ -1,0 +1,22 @@
+filename = 'ForgottenRelics-1.7.10-1.7.4.jar'
+name = 'Forgotten Relics Unofficial'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.7.10' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.7.4'
+
+[download]
+hash = 'c0f496470b0918ba4fa8f4581fc1aba9239c4e488784ff2f2bfced8e7f1443ade0d5e0b97b147ab48b2254e98f683bb9f2df4d67c9cb2fd41fbbda77db506baf'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ruYpd5sW/versions/ZEzrCjEe/ForgottenRelics-1.7.10-1.7.4.jar'
+
+[update.modrinth]
+mod-id = 'ruYpd5sW'
+version = 'ZEzrCjEe'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'pfjLUfGv'
+type = 'REQUIRED'

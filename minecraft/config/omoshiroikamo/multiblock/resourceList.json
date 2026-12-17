@@ -1,0 +1,1051 @@
+[
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stone",
+    "focusColor": "GRAY",
+    "weights": [
+      32.0,
+      32.0,
+      32.0,
+      32.0,
+      32.0,
+      32.0
+    ],
+    "focusedWeights": [
+      160.0,
+      160.0,
+      160.0,
+      160.0,
+      160.0,
+      160.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "etfuturum:stone",
+    "meta": 1,
+    "focusColor": "PINK",
+    "weights": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "focusedWeights": [
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "etfuturum:stone",
+    "meta": 3,
+    "focusColor": "WHITE",
+    "weights": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "focusedWeights": [
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "etfuturum:stone",
+    "meta": 5,
+    "focusColor": "GRAY",
+    "weights": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "focusedWeights": [
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:gravel",
+    "focusColor": "LIGHT_GRAY",
+    "weights": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "focusedWeights": [
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:grass",
+    "focusColor": "GREEN",
+    "weights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "focusedWeights": [
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:dirt",
+    "focusColor": "BROWN",
+    "weights": [
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      20.0
+    ],
+    "focusedWeights": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "etfuturum:coarse_dirt",
+    "focusColor": "BROWN",
+    "weights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "focusedWeights": [
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:sand",
+    "focusColor": "YELLOW",
+    "weights": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "focusedWeights": [
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:sand",
+    "meta": 1,
+    "focusColor": "YELLOW",
+    "weights": [
+      24.0,
+      24.0,
+      24.0,
+      24.0,
+      24.0,
+      24.0
+    ],
+    "focusedWeights": [
+      120.0,
+      120.0,
+      120.0,
+      120.0,
+      120.0,
+      120.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:sandstone",
+    "focusColor": "YELLOW",
+    "weights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "focusedWeights": [
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:cobblestone",
+    "focusColor": "GRAY",
+    "weights": [
+      28.0,
+      28.0,
+      28.0,
+      28.0,
+      28.0,
+      28.0
+    ],
+    "focusedWeights": [
+      140.0,
+      140.0,
+      140.0,
+      140.0,
+      140.0,
+      140.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:mossy_cobblestone",
+    "focusColor": "GREEN",
+    "weights": [
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0
+    ],
+    "focusedWeights": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:obsidian",
+    "focusColor": "PURPLE",
+    "weights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "focusedWeights": [
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0,
+      50.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:clay",
+    "focusColor": "LIGHT_GRAY",
+    "weights": [
+      12.0,
+      12.0,
+      12.0,
+      12.0,
+      12.0,
+      12.0
+    ],
+    "focusedWeights": [
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:netherrack",
+    "focusColor": "RED",
+    "weights": [
+      500.0,
+      500.0,
+      500.0,
+      500.0,
+      500.0,
+      500.0
+    ],
+    "focusedWeights": [
+      2500.0,
+      2500.0,
+      2500.0,
+      2500.0,
+      2500.0,
+      2500.0
+    ],
+    "dimensions": [
+      -1
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:soul_sand",
+    "focusColor": "BROWN",
+    "weights": [
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0,
+      400.0
+    ],
+    "focusedWeights": [
+      2000.0,
+      2000.0,
+      2000.0,
+      2000.0,
+      2000.0,
+      2000.0
+    ],
+    "dimensions": [
+      -1
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:mycelium",
+    "focusColor": "PURPLE",
+    "weights": [
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "focusedWeights": [
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0,
+      40.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:end_stone",
+    "focusColor": "WHITE",
+    "weights": [
+      13.0,
+      13.0,
+      13.0,
+      13.0,
+      13.0,
+      13.0
+    ],
+    "focusedWeights": [
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0,
+      65.0
+    ],
+    "dimensions": [
+      1
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:hardened_clay",
+    "focusColor": "RED",
+    "weights": [
+      12.0,
+      12.0,
+      12.0,
+      12.0,
+      12.0,
+      12.0
+    ],
+    "focusedWeights": [
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "focusColor": "WHITE",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 1,
+    "focusColor": "ORANGE",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 2,
+    "focusColor": "MAGENTA",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 3,
+    "focusColor": "LIGHT_BLUE",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 4,
+    "focusColor": "YELLOW",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 5,
+    "focusColor": "LIME",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 6,
+    "focusColor": "PINK",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 7,
+    "focusColor": "GRAY",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 8,
+    "focusColor": "LIGHT_GRAY",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 9,
+    "focusColor": "CYAN",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 10,
+    "focusColor": "PURPLE",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 11,
+    "focusColor": "BLUE",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 12,
+    "focusColor": "BROWN",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 13,
+    "focusColor": "GREEN",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 14,
+    "focusColor": "RED",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:stained_hardened_clay",
+    "meta": 15,
+    "focusColor": "BLACK",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "minecraft:sponge",
+    "focusColor": "YELLOW",
+    "weights": [
+      28.0,
+      28.0,
+      28.0,
+      28.0,
+      28.0,
+      28.0
+    ],
+    "focusedWeights": [
+      140.0,
+      140.0,
+      140.0,
+      140.0,
+      140.0,
+      140.0
+    ],
+    "dimensions": [
+      0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "omoshiroikamo:alabaster",
+    "focusColor": "WHITE",
+    "weights": [
+      12.0,
+      12.0,
+      12.0,
+      12.0,
+      12.0,
+      12.0
+    ],
+    "focusedWeights": [
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "omoshiroikamo:basalt",
+    "focusColor": "BLACK",
+    "weights": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "focusedWeights": [
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "omoshiroikamo:hardened_stone",
+    "focusColor": "GRAY",
+    "weights": [
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      20.0
+    ],
+    "focusedWeights": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "chisel:limestone",
+    "focusColor": "LIME",
+    "weights": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "focusedWeights": [
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "chisel:marble",
+    "focusColor": "WHITE",
+    "weights": [
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0,
+      30.0
+    ],
+    "focusedWeights": [
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0,
+      150.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "TConstruct:CraftedSoil",
+    "meta": 5,
+    "focusColor": "GREEN",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "TConstruct:slime.grass",
+    "focusColor": "GREEN",
+    "weights": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "focusedWeights": [
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "appliedenergistics2:tile.BlockSkyStone",
+    "focusColor": "BLACK",
+    "weights": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "focusedWeights": [
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0,
+      10.0
+    ]
+  },
+  {
+    "type": "BLOCK",
+    "id": "omoshiroikamo:mica",
+    "focusColor": "WHITE",
+    "weights": [
+      2.0,
+      4.0,
+      6.0,
+      8.0,
+      12.0,
+      16.0
+    ],
+    "focusedWeights": [
+      10.0,
+      20.0,
+      30.0,
+      40.0,
+      60.0,
+      80.0
+    ]
+  }
+]

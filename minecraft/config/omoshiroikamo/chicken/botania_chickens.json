@@ -1,0 +1,71 @@
+[
+  {
+    "id": 100,
+    "name": "TerrasteelChicken",
+    "enabled": true,
+    "texture": "TerrasteelChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotTerrasteel"
+    },
+    "bgColor": "0x3FF123",
+    "fgColor": "0xF5FCF1",
+    "spawnType": "NONE",
+    "parent1": "EnderChicken",
+    "parent2": "ManasteelChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 100
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "ManasteelChicken",
+    "enabled": true,
+    "texture": "ManasteelChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotManasteel"
+    },
+    "bgColor": "0x69D7FF",
+    "fgColor": "0x002C4B",
+    "spawnType": "NONE",
+    "parent1": "IronChicken",
+    "parent2": "GhastChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 101
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "ElementiumChicken",
+    "enabled": true,
+    "texture": "ElementiumChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "nuggetElvenElementium"
+    },
+    "bgColor": "0xF655F3",
+    "fgColor": "0xB407B7",
+    "spawnType": "NONE",
+    "parent1": "ManasteelChicken",
+    "parent2": "TerrasteelChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 102
+      }
+    ]
+  }
+]

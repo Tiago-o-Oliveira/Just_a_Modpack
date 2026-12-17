@@ -1,0 +1,119 @@
+[
+  {
+    "id": 200,
+    "name": "NutrientDistillationCow",
+    "enabled": true,
+    "fluid": {
+      "name": "nutrient_distillation",
+      "amount": 1000
+    },
+    "bgColor": "0x4E2A04",
+    "fgColor": "0xD3A156",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 201,
+    "name": "HootchCow",
+    "enabled": true,
+    "fluid": {
+      "name": "hootch",
+      "amount": 1000
+    },
+    "bgColor": "0x8C6239",
+    "fgColor": "0xF2D9AC",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 202,
+    "name": "RocketFuelCow",
+    "enabled": true,
+    "fluid": {
+      "name": "rocket_fuel",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFF33",
+    "fgColor": "0xFFCC00",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 203,
+    "name": "FireWaterCow",
+    "enabled": true,
+    "fluid": {
+      "name": "fire_water",
+      "amount": 1000
+    },
+    "bgColor": "0xFF3300",
+    "fgColor": "0xFFFF66",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "HELL"
+  },
+  {
+    "id": 204,
+    "name": "LiquidSunshineCow",
+    "enabled": true,
+    "fluid": {
+      "name": "liquid_sunshine",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFF66",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 205,
+    "name": "CloudSeedCow",
+    "enabled": true,
+    "fluid": {
+      "name": "cloud_seed",
+      "amount": 1000
+    },
+    "bgColor": "0xA0C4FF",
+    "fgColor": "0xCAF0F8",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "SNOW"
+  },
+  {
+    "id": 206,
+    "name": "CloudSeedConcentratedCow",
+    "enabled": true,
+    "fluid": {
+      "name": "cloud_seed_concentrated",
+      "amount": 1000
+    },
+    "bgColor": "0x5390D9",
+    "fgColor": "0x90E0EF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "SNOW"
+  },
+  {
+    "id": 207,
+    "name": "EnderDistillationCow",
+    "enabled": true,
+    "fluid": {
+      "name": "ender_distillation",
+      "amount": 1000
+    },
+    "bgColor": "0x006666",
+    "fgColor": "0x33CCCC",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "HELL"
+  },
+  {
+    "id": 208,
+    "name": "VaporOfLevityCow",
+    "enabled": true,
+    "fluid": {
+      "name": "vapor_of_levity",
+      "amount": 1000
+    },
+    "bgColor": "0xCCFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  }
+]

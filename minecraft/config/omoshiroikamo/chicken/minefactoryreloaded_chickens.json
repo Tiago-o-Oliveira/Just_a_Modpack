@@ -1,0 +1,23 @@
+[
+  {
+    "id": 600,
+    "name": "PinkSlimeChicken",
+    "enabled": true,
+    "texture": "PinkSlimeChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "slimeballPink"
+    },
+    "bgColor": "0xC8738A",
+    "fgColor": "0x804954",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 600
+      }
+    ]
+  }
+]

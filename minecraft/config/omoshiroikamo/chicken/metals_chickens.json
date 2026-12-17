@@ -1,0 +1,669 @@
+[
+  {
+    "id": 200,
+    "name": "InvarChicken",
+    "enabled": true,
+    "texture": "InvarChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotInvar"
+    },
+    "bgColor": "0x989585",
+    "fgColor": "0xD1CCB6",
+    "spawnType": "NONE",
+    "parent1": "IronChicken",
+    "parent2": "NickelChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 200
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "name": "BronzeChicken",
+    "enabled": true,
+    "texture": "BronzeChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotBronze"
+    },
+    "bgColor": "0x9A6731",
+    "fgColor": "0xF6A44E",
+    "spawnType": "NONE",
+    "parent1": "CopperChicken",
+    "parent2": "TinChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 201
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "name": "ZincChicken",
+    "enabled": true,
+    "texture": "ZincChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotZinc"
+    },
+    "bgColor": "0xB7B7B7",
+    "fgColor": "0x868686",
+    "spawnType": "NONE",
+    "parent1": "WhiteChicken",
+    "parent2": "ClayChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 202
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "name": "TinChicken",
+    "enabled": true,
+    "texture": "TinChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotTin"
+    },
+    "bgColor": "0xFFF7EE",
+    "fgColor": "0xBBB1A7",
+    "spawnType": "NONE",
+    "parent1": "WhiteChicken",
+    "parent2": "ClayChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 203
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "name": "SteelChicken",
+    "enabled": true,
+    "texture": "SteelChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotSteel"
+    },
+    "bgColor": "0xD3E1E3",
+    "fgColor": "0x8E9799",
+    "spawnType": "NONE",
+    "parent1": "IronChicken",
+    "parent2": "CoalChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 204
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "name": "SilverChicken",
+    "enabled": true,
+    "texture": "SilverChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotSilver"
+    },
+    "bgColor": "0xBEBEBE",
+    "fgColor": "0xFFFFFF",
+    "spawnType": "NONE",
+    "parent1": "IronChicken",
+    "parent2": "WhiteChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 205
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "name": "PlatinumChicken",
+    "enabled": true,
+    "texture": "PlatinumChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotPlatinum"
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0x8D9A96",
+    "spawnType": "NONE",
+    "parent1": "NickelChicken",
+    "parent2": "SilverChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 206
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "name": "NickelChicken",
+    "enabled": true,
+    "texture": "NickelChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotNickel"
+    },
+    "bgColor": "0xEFFFEC",
+    "fgColor": "0xA2B69F",
+    "spawnType": "NONE",
+    "parent1": "WhiteChicken",
+    "parent2": "GreenChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 207
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "name": "LeadChicken",
+    "enabled": true,
+    "texture": "LeadChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotLead"
+    },
+    "bgColor": "0x777777",
+    "fgColor": "0x383838",
+    "spawnType": "NONE",
+    "parent1": "IronChicken",
+    "parent2": "CyanChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 208
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "name": "CopperChicken",
+    "enabled": true,
+    "texture": "CopperChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotCopper"
+    },
+    "bgColor": "0xC06A48",
+    "fgColor": "0xFF9D76",
+    "spawnType": "NONE",
+    "parent1": "YellowChicken",
+    "parent2": "BrownChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 209
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "name": "BrassChicken",
+    "enabled": true,
+    "texture": "BrassChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotBrass"
+    },
+    "bgColor": "0xA99340",
+    "fgColor": "0xFFE377",
+    "spawnType": "NONE",
+    "parent1": "CopperChicken",
+    "parent2": "ZincChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 210
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "name": "CupronickelChicken",
+    "enabled": true,
+    "texture": "CupronickelChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotCupronickel"
+    },
+    "bgColor": "0xD8CCB4",
+    "fgColor": "0x98896C",
+    "spawnType": "NONE",
+    "parent1": "CopperChicken",
+    "parent2": "NickelChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 211
+      }
+    ]
+  },
+  {
+    "id": 212,
+    "name": "ElectrumChicken",
+    "enabled": true,
+    "texture": "ElectrumChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotElectrum"
+    },
+    "bgColor": "0xFFF2B1",
+    "fgColor": "0xD4BE50",
+    "spawnType": "NONE",
+    "parent1": "SilverChicken",
+    "parent2": "GoldChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 212
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "name": "SiliconChicken",
+    "enabled": true,
+    "texture": "SiliconChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "itemSilicon"
+    },
+    "bgColor": "0x5F706B",
+    "fgColor": "0x424242",
+    "spawnType": "NONE",
+    "parent1": "ClayChicken",
+    "parent2": "SandChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 213
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "name": "SulfurChicken",
+    "enabled": true,
+    "texture": "SulfurChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "dustSulfur"
+    },
+    "bgColor": "0xFFE782",
+    "fgColor": "0xAD9326",
+    "spawnType": "NONE",
+    "parent1": "GunpowderChicken",
+    "parent2": "FlintChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 214
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "name": "SaltpeterChicken",
+    "enabled": true,
+    "texture": "SaltpeterChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "dustSaltpeter"
+    },
+    "bgColor": "0xDDD6D6",
+    "fgColor": "0xAC9E9D",
+    "spawnType": "NONE",
+    "parent1": "SulfurChicken",
+    "parent2": "RedstoneChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 215
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "name": "AluminiumChicken",
+    "enabled": true,
+    "texture": "AluminiumChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotAluminum|ingotAluminium"
+    },
+    "bgColor": "0xD3DDDC",
+    "fgColor": "0xCBD7D6",
+    "spawnType": "NONE",
+    "parent1": "FlintChicken",
+    "parent2": "IronChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 216
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "name": "AmberChicken",
+    "enabled": true,
+    "texture": "AmberChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "gemAmber"
+    },
+    "bgColor": "0xFFAD21",
+    "fgColor": "0x7F5113",
+    "spawnType": "NONE",
+    "parent1": "WaterChicken",
+    "parent2": "LogChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 217
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "name": "AmethystChicken",
+    "enabled": true,
+    "texture": "AmethystChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "gemAmethyst"
+    },
+    "bgColor": "0xE051ED",
+    "fgColor": "0x841D8E",
+    "spawnType": "NONE",
+    "parent1": "GhastChicken",
+    "parent2": "PurpleChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 218
+      }
+    ]
+  },
+  {
+    "id": 219,
+    "name": "MalachiteChicken",
+    "enabled": true,
+    "texture": "MalachiteChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "gemMalachite"
+    },
+    "bgColor": "0x29B17F",
+    "fgColor": "0x085F50",
+    "spawnType": "NONE",
+    "parent1": "CopperChicken",
+    "parent2": "CoalChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 219
+      }
+    ]
+  },
+  {
+    "id": 220,
+    "name": "PeridotChicken",
+    "enabled": true,
+    "texture": "PeridotChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "gemPeridot"
+    },
+    "bgColor": "0x6CA127",
+    "fgColor": "0x29430B",
+    "spawnType": "NONE",
+    "parent1": "SiliconChicken",
+    "parent2": "GreenChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 220
+      }
+    ]
+  },
+  {
+    "id": 221,
+    "name": "RubyChicken",
+    "enabled": true,
+    "texture": "RubyChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "gemRuby"
+    },
+    "bgColor": "0xB7002E",
+    "fgColor": "0x5A0116",
+    "spawnType": "NONE",
+    "parent1": "RedChicken",
+    "parent2": "AluminiumChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 221
+      }
+    ]
+  },
+  {
+    "id": 222,
+    "name": "SapphireChicken",
+    "enabled": true,
+    "texture": "SapphireChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "gemSapphire"
+    },
+    "bgColor": "0x19689A",
+    "fgColor": "0x0D4565",
+    "spawnType": "NONE",
+    "parent1": "BlueChicken",
+    "parent2": "AluminiumChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 222
+      }
+    ]
+  },
+  {
+    "id": 223,
+    "name": "TanzaniteChicken",
+    "enabled": true,
+    "texture": "TanzaniteChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "gemTanzanite"
+    },
+    "bgColor": "0x7310C0",
+    "fgColor": "0x5A007F",
+    "spawnType": "NONE",
+    "parent1": "QuartzChicken",
+    "parent2": "PurpleChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 223
+      }
+    ]
+  },
+  {
+    "id": 224,
+    "name": "TopazChicken",
+    "enabled": true,
+    "texture": "TopazChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "gemTopaz"
+    },
+    "bgColor": "0xD64D00",
+    "fgColor": "0x7C3400",
+    "spawnType": "NONE",
+    "parent1": "QuartzChicken",
+    "parent2": "OrangeChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 224
+      }
+    ]
+  },
+  {
+    "id": 225,
+    "name": "GarnetChicken",
+    "enabled": true,
+    "texture": "GarnetChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "gemGarnet|gemRedGarnet"
+    },
+    "bgColor": "0xA45962",
+    "fgColor": "0x44171A",
+    "spawnType": "NONE",
+    "parent1": "SapphireChicken",
+    "parent2": "RubyChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 225
+      }
+    ]
+  },
+  {
+    "id": 226,
+    "name": "SaltChicken",
+    "enabled": true,
+    "texture": "SaltChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "itemSalt|dustSalt|foodSalt"
+    },
+    "bgColor": "0xEAE8DA",
+    "fgColor": "0xDBD9CC",
+    "spawnType": "NONE",
+    "parent1": "WaterChicken",
+    "parent2": "LavaChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 226
+      }
+    ]
+  },
+  {
+    "id": 227,
+    "name": "RubberChicken",
+    "enabled": true,
+    "texture": "RubberChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "itemRubber|materialRubber"
+    },
+    "bgColor": "0x895D02",
+    "fgColor": "0x4E3209",
+    "spawnType": "NONE",
+    "parent1": "LogChicken",
+    "parent2": "OrangeChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 227
+      }
+    ]
+  },
+  {
+    "id": 228,
+    "name": "UraniumChicken",
+    "enabled": true,
+    "texture": "UraniumChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotUranium"
+    },
+    "bgColor": "0x91D76D",
+    "fgColor": "0x9CE26C",
+    "spawnType": "NONE",
+    "parent1": "RedstoneChicken",
+    "parent2": "EnderChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 228
+      }
+    ]
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": 400,
+    "name": "BasalzRodChicken",
+    "enabled": true,
+    "texture": "BasalzRodChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "rodBasalz"
+    },
+    "bgColor": "0x6E6664",
+    "fgColor": "0x980000",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 400
+      }
+    ]
+  },
+  {
+    "id": 401,
+    "name": "BlitzRodChicken",
+    "enabled": true,
+    "texture": "BlitzRodChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "rodBlitz"
+    },
+    "bgColor": "0xECE992",
+    "fgColor": "0x66E5EF",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 401
+      }
+    ]
+  },
+  {
+    "id": 402,
+    "name": "BlizzRodChicken",
+    "enabled": true,
+    "texture": "BlizzRodChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "rodBlizz"
+    },
+    "bgColor": "0x88E0FF",
+    "fgColor": "0x1D3B95",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 402
+      }
+    ]
+  },
+  {
+    "id": 403,
+    "name": "CinnabarChicken",
+    "enabled": true,
+    "texture": "CinnabarChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "crystalCinnabar"
+    },
+    "bgColor": "0xE49790",
+    "fgColor": "0x9B3229",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 403
+      }
+    ]
+  },
+  {
+    "id": 404,
+    "name": "EnderiumChicken",
+    "enabled": true,
+    "texture": "EnderiumChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "nuggetEnderium"
+    },
+    "bgColor": "0x127575",
+    "fgColor": "0x0A4849",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 404
+      }
+    ]
+  },
+  {
+    "id": 405,
+    "name": "LumiumChicken",
+    "enabled": true,
+    "texture": "LumiumChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotLumium"
+    },
+    "bgColor": "0xFCFFB4",
+    "fgColor": "0xF4B134",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 405
+      }
+    ]
+  },
+  {
+    "id": 406,
+    "name": "MithrilChicken",
+    "enabled": true,
+    "texture": "MithrilChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotMithril"
+    },
+    "bgColor": "0x5A89A8",
+    "fgColor": "0xA7FFFF",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 406
+      }
+    ]
+  },
+  {
+    "id": 407,
+    "name": "SignalumChicken",
+    "enabled": true,
+    "texture": "SignalumChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotSignalum"
+    },
+    "bgColor": "0xFFA424",
+    "fgColor": "0xC63200",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 407
+      }
+    ]
+  }
+]

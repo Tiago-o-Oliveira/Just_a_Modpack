@@ -1,0 +1,19 @@
+filename = 'EnchantingPlus-1.7.10-3.0.2-d.jar'
+name = 'Enchanting Plus'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.7.10' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'd'
+
+[download]
+hash = '2c5bebaadfb7763c0533f17bca7d6f20ea64f65cb7dd0d875f3f08617be26696cea0ee645031a5f8a3fa2833c37cc7da15742783b83e863d373aa4d18046a76d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/SXmIbFhs/versions/4k6sJB6t/EnchantingPlus-1.7.10-3.0.2-d.jar'
+
+[update.modrinth]
+mod-id = 'SXmIbFhs'
+version = '4k6sJB6t'

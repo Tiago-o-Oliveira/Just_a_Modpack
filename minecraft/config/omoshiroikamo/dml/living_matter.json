@@ -1,0 +1,23 @@
+[
+  {
+    "id": 0,
+    "displayName": "overworldian",
+    "texture": "omoshiroikamo:dml/living/overworldian",
+    "xpValue": 10,
+    "enabled": true
+  },
+  {
+    "id": 1,
+    "displayName": "hellish",
+    "texture": "omoshiroikamo:dml/living/hellish",
+    "xpValue": 14,
+    "enabled": true
+  },
+  {
+    "id": 2,
+    "displayName": "extraterrestrial",
+    "texture": "omoshiroikamo:dml/living/extraterrestrial",
+    "xpValue": 20,
+    "enabled": true
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": 0,
+    "name": "WaterCow",
+    "enabled": true,
+    "fluid": {
+      "name": "water",
+      "amount": 1000
+    },
+    "bgColor": "0x000099",
+    "fgColor": "0x8080FF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 1,
+    "name": "LavaCow",
+    "enabled": true,
+    "fluid": {
+      "name": "lava",
+      "amount": 1000
+    },
+    "bgColor": "0xCC3300",
+    "fgColor": "0xFFFF00",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "HELL"
+  }
+]

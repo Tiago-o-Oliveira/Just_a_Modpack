@@ -1,0 +1,57 @@
+[
+  {
+    "tier": 0,
+    "killMultiplier": 1,
+    "dataToNext": 6,
+    "canSimulate": false,
+    "pristineChance": 0,
+    "pristine": 2,
+    "maxWave": 1,
+    "affixes": 0,
+    "glitchChance": 0
+  },
+  {
+    "tier": 1,
+    "killMultiplier": 4,
+    "dataToNext": 48,
+    "canSimulate": true,
+    "pristineChance": 5,
+    "pristine": 5,
+    "maxWave": 2,
+    "affixes": 1,
+    "glitchChance": 1
+  },
+  {
+    "tier": 2,
+    "killMultiplier": 10,
+    "dataToNext": 300,
+    "canSimulate": true,
+    "pristineChance": 11,
+    "pristine": 8,
+    "maxWave": 4,
+    "affixes": 1,
+    "glitchChance": 3
+  },
+  {
+    "tier": 3,
+    "killMultiplier": 18,
+    "dataToNext": 900,
+    "canSimulate": true,
+    "pristineChance": 18,
+    "pristine": 24,
+    "maxWave": 5,
+    "affixes": 2,
+    "glitchChance": 6
+  },
+  {
+    "tier": 4,
+    "killMultiplier": 0,
+    "dataToNext": 0,
+    "canSimulate": true,
+    "pristineChance": 26,
+    "pristine": 42,
+    "maxWave": 7,
+    "affixes": 3,
+    "glitchChance": 11
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "dimensions": [
+    {
+      "id": 0,
+      "name": "Overworld",
+      "catalystItem": "minecraft:grass",
+      "catalystMeta": 0
+    },
+    {
+      "id": -1,
+      "name": "Nether",
+      "catalystItem": "minecraft:netherrack",
+      "catalystMeta": 0
+    },
+    {
+      "id": 1,
+      "name": "The End",
+      "catalystItem": "minecraft:end_stone",
+      "catalystMeta": 0
+    }
+  ]
+}

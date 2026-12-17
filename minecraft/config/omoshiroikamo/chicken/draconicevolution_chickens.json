@@ -1,0 +1,48 @@
+[
+  {
+    "id": 900,
+    "name": "DraconiumChicken",
+    "enabled": true,
+    "texture": "DraconiumChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "ingotDraconium"
+    },
+    "bgColor": "0x301549",
+    "fgColor": "0x1A0C27",
+    "spawnType": "NONE",
+    "parent1": "PigIronChicken",
+    "parent2": "EnderChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 900
+      }
+    ]
+  },
+  {
+    "id": 901,
+    "name": "DraconiumAwakenedChicken",
+    "enabled": true,
+    "texture": "DraconiumAwakenedChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "ore": "nuggetDraconiumAwakened"
+    },
+    "bgColor": "0xCC440C",
+    "fgColor": "0x9C691A",
+    "spawnType": "NONE",
+    "parent1": "DraconiumChicken",
+    "parent2": "EnderChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 901
+      }
+    ]
+  }
+]

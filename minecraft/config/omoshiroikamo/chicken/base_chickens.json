@@ -1,0 +1,985 @@
+[
+  {
+    "id": 0,
+    "name": "WhiteChicken",
+    "enabled": true,
+    "texture": "WhiteChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 15
+    },
+    "dropItem": {
+      "name": "minecraft:bone"
+    },
+    "bgColor": "0xF0F0F0",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NORMAL",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 1,
+    "name": "YellowChicken",
+    "enabled": true,
+    "texture": "YellowChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 11
+    },
+    "bgColor": "0xDECF2A",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 2,
+    "name": "BlueChicken",
+    "enabled": true,
+    "texture": "BlueChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 4
+    },
+    "bgColor": "0x253192",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 3,
+    "name": "GreenChicken",
+    "enabled": true,
+    "texture": "GreenChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 2
+    },
+    "bgColor": "0x3B511A",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 4,
+    "name": "RedChicken",
+    "enabled": true,
+    "texture": "RedChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 1
+    },
+    "bgColor": "0xB3312C",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 5,
+    "name": "BlackChicken",
+    "enabled": true,
+    "texture": "BlackChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye"
+    },
+    "bgColor": "0x1E1B1B",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 6,
+    "name": "PinkChicken",
+    "enabled": true,
+    "texture": "PinkChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 9
+    },
+    "bgColor": "0xD88198",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "parent1": "RedChicken",
+    "parent2": "WhiteChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 7,
+    "name": "PurpleChicken",
+    "enabled": true,
+    "texture": "PurpleChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 5
+    },
+    "bgColor": "0x7B2FBE",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "parent1": "BlueChicken",
+    "parent2": "RedChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 8,
+    "name": "OrangeChicken",
+    "enabled": true,
+    "texture": "OrangeChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 14
+    },
+    "bgColor": "0xEB8844",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "parent1": "RedChicken",
+    "parent2": "YellowChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 9,
+    "name": "LightBlueChicken",
+    "enabled": true,
+    "texture": "LightBlueChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 12
+    },
+    "bgColor": "0x6689D3",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "parent1": "WhiteChicken",
+    "parent2": "BlueChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 10,
+    "name": "LimeChicken",
+    "enabled": true,
+    "texture": "LimeChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 10
+    },
+    "bgColor": "0x41CD34",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "parent1": "GreenChicken",
+    "parent2": "WhiteChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 11,
+    "name": "GrayChicken",
+    "enabled": true,
+    "texture": "GrayChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 8
+    },
+    "bgColor": "0x434343",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "parent1": "BlackChicken",
+    "parent2": "WhiteChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 12,
+    "name": "CyanChicken",
+    "enabled": true,
+    "texture": "CyanChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 6
+    },
+    "bgColor": "0x287697",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "parent1": "BlueChicken",
+    "parent2": "GreenChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 13,
+    "name": "LightGrayChicken",
+    "enabled": true,
+    "texture": "LightGrayChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 7
+    },
+    "bgColor": "0xABABAB",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "parent1": "GrayChicken",
+    "parent2": "WhiteChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 14,
+    "name": "MagentaChicken",
+    "enabled": true,
+    "texture": "MagentaChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 13
+    },
+    "bgColor": "0xC354CD",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "parent1": "PurpleChicken",
+    "parent2": "PinkChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 15,
+    "name": "BrownChicken",
+    "enabled": true,
+    "texture": "BrownChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:dye",
+      "meta": 3
+    },
+    "bgColor": "0x51301A",
+    "fgColor": "0xF2F2F2",
+    "spawnType": "NONE",
+    "parent1": "RedChicken",
+    "parent2": "GreenChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1
+  },
+  {
+    "id": 16,
+    "name": "SmartChicken",
+    "enabled": true,
+    "texture": "SmartChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:egg"
+    },
+    "bgColor": "0x1C77FF",
+    "fgColor": "0xFFFF00",
+    "spawnType": "NONE",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 16
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "FlintChicken",
+    "enabled": true,
+    "texture": "FlintChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:flint"
+    },
+    "bgColor": "0x2A2A2A",
+    "fgColor": "0xA3A375",
+    "spawnType": "NORMAL",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 17
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "QuartzChicken",
+    "enabled": true,
+    "texture": "QuartzChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:quartz"
+    },
+    "bgColor": "0xEEEEEE",
+    "fgColor": "0x1A0000",
+    "spawnType": "HELL",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 18
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "LogChicken",
+    "enabled": true,
+    "texture": "LogChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:log"
+    },
+    "bgColor": "0x98846D",
+    "fgColor": "0x528358",
+    "spawnType": "NORMAL",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 19
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "SandChicken",
+    "enabled": true,
+    "texture": "SandChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:sand"
+    },
+    "bgColor": "0xECE5B1",
+    "fgColor": "0xA7A06C",
+    "spawnType": "NORMAL",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 20
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "StringChicken",
+    "enabled": true,
+    "texture": "StringChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:string"
+    },
+    "dropItem": {
+      "name": "minecraft:spider_eye"
+    },
+    "bgColor": "0x331A00",
+    "fgColor": "0x800000",
+    "spawnType": "NONE",
+    "parent1": "BlackChicken",
+    "parent2": "LogChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 21
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "GlowstoneChicken",
+    "enabled": true,
+    "texture": "GlowstoneChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:glowstone_dust"
+    },
+    "bgColor": "0xFFFF66",
+    "fgColor": "0xFFFF00",
+    "spawnType": "NONE",
+    "parent1": "QuartzChicken",
+    "parent2": "YellowChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 22
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "GunpowderChicken",
+    "enabled": true,
+    "texture": "GunpowderChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:gunpowder"
+    },
+    "bgColor": "0x999999",
+    "fgColor": "0x404040",
+    "spawnType": "NONE",
+    "parent1": "SandChicken",
+    "parent2": "FlintChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 23
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "RedstoneChicken",
+    "enabled": true,
+    "texture": "RedstoneChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:redstone"
+    },
+    "bgColor": "0xE60000",
+    "fgColor": "0x800000",
+    "spawnType": "NONE",
+    "parent1": "RedChicken",
+    "parent2": "SandChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 24
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "GlassChicken",
+    "enabled": true,
+    "texture": "GlassChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:glass"
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xEEEEFF",
+    "spawnType": "NONE",
+    "parent1": "QuartzChicken",
+    "parent2": "RedstoneChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 25
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "IronChicken",
+    "enabled": true,
+    "texture": "IronChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:iron_ingot"
+    },
+    "bgColor": "0xFFFFCC",
+    "fgColor": "0xFFCCCC",
+    "spawnType": "NONE",
+    "parent1": "FlintChicken",
+    "parent2": "WhiteChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 26
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "CoalChicken",
+    "enabled": true,
+    "texture": "CoalChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:coal"
+    },
+    "bgColor": "0x262626",
+    "fgColor": "0x000000",
+    "spawnType": "NONE",
+    "parent1": "FlintChicken",
+    "parent2": "LogChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 27
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "GoldChicken",
+    "enabled": true,
+    "texture": "GoldChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:gold_ingot"
+    },
+    "bgColor": "0xCCCC00",
+    "fgColor": "0xFFFF80",
+    "spawnType": "NONE",
+    "parent1": "IronChicken",
+    "parent2": "YellowChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 28
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "SnowballChicken",
+    "enabled": true,
+    "texture": "SnowballChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:snowball"
+    },
+    "bgColor": "0x33BBFF",
+    "fgColor": "0x0088CC",
+    "spawnType": "SNOW",
+    "parent1": "BlueChicken",
+    "parent2": "LogChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 29
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "WaterChicken",
+    "enabled": true,
+    "texture": "WaterChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "omoshiroikamo:liquid_egg"
+    },
+    "bgColor": "0x000099",
+    "fgColor": "0x8080FF",
+    "spawnType": "NONE",
+    "parent1": "GunpowderChicken",
+    "parent2": "SnowballChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 30
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "LavaChicken",
+    "enabled": true,
+    "texture": "LavaChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "omoshiroikamo:liquid_egg",
+      "meta": 1
+    },
+    "bgColor": "0xCC3300",
+    "fgColor": "0xFFFF00",
+    "spawnType": "HELL",
+    "parent1": "CoalChicken",
+    "parent2": "QuartzChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 31
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "ClayChicken",
+    "enabled": true,
+    "texture": "ClayChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:clay_ball"
+    },
+    "bgColor": "0xCCCCCC",
+    "fgColor": "0xBFBFBF",
+    "spawnType": "NONE",
+    "parent1": "SnowballChicken",
+    "parent2": "SandChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 32
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "LeatherChicken",
+    "enabled": true,
+    "texture": "LeatherChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:leather"
+    },
+    "bgColor": "0x222222",
+    "fgColor": "0xC5C5C5",
+    "spawnType": "NONE",
+    "parent1": "StringChicken",
+    "parent2": "BrownChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 33
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "NetherwartChicken",
+    "enabled": true,
+    "texture": "NetherwartChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:nether_wart"
+    },
+    "bgColor": "0x800000",
+    "fgColor": "0x331A00",
+    "spawnType": "NONE",
+    "parent1": "BrownChicken",
+    "parent2": "GlowstoneChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 34
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "DiamondChicken",
+    "enabled": true,
+    "texture": "DiamondChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:diamond"
+    },
+    "bgColor": "0x99CCFF",
+    "fgColor": "0xE6F2FF",
+    "spawnType": "NONE",
+    "parent1": "GlassChicken",
+    "parent2": "GoldChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 35
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "BlazeChicken",
+    "enabled": true,
+    "texture": "BlazeChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:blaze_rod"
+    },
+    "bgColor": "0xFFFF66",
+    "fgColor": "0xFF3300",
+    "spawnType": "NONE",
+    "parent1": "GoldChicken",
+    "parent2": "LavaChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 36
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "SlimeChicken",
+    "enabled": true,
+    "texture": "SlimeChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:slime_ball"
+    },
+    "bgColor": "0x009933",
+    "fgColor": "0x99FFBB",
+    "spawnType": "NONE",
+    "parent1": "ClayChicken",
+    "parent2": "GreenChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 37
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "EnderChicken",
+    "enabled": true,
+    "texture": "EnderChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:ender_pearl"
+    },
+    "bgColor": "0x001A00",
+    "fgColor": "0x001A33",
+    "spawnType": "NONE",
+    "parent1": "DiamondChicken",
+    "parent2": "NetherwartChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 38
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "GhastChicken",
+    "enabled": true,
+    "texture": "GhastChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:ghast_tear"
+    },
+    "bgColor": "0xFFFFCC",
+    "fgColor": "0xFFFFFF",
+    "spawnType": "NONE",
+    "parent1": "WhiteChicken",
+    "parent2": "BlazeChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 39
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "EmeraldChicken",
+    "enabled": true,
+    "texture": "EmeraldChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:emerald"
+    },
+    "bgColor": "0x00CC00",
+    "fgColor": "0x003300",
+    "spawnType": "NONE",
+    "parent1": "DiamondChicken",
+    "parent2": "GreenChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 40
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "MagmaChicken",
+    "enabled": true,
+    "texture": "MagmaChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:magma_cream"
+    },
+    "bgColor": "0xC54901",
+    "fgColor": "0x7DEA65",
+    "spawnType": "NONE",
+    "parent1": "SlimeChicken",
+    "parent2": "BlazeChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 41
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "XpChicken",
+    "enabled": true,
+    "texture": "XpChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "omoshiroikamo:solid_xp"
+    },
+    "bgColor": "0x3DFF1E",
+    "fgColor": "0x3FF123",
+    "spawnType": "NONE",
+    "parent1": "EmeraldChicken",
+    "parent2": "GreenChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 42
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "PShardChicken",
+    "enabled": true,
+    "texture": "PShardChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "etfuturum:prismarine_shard"
+    },
+    "bgColor": "0x43806E",
+    "fgColor": "0x9FCBBC",
+    "spawnType": "NONE",
+    "parent1": "WaterChicken",
+    "parent2": "BlueChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 43
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "PCrystalChicken",
+    "enabled": true,
+    "texture": "PCrystalChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "etfuturum:prismarine_crystals"
+    },
+    "bgColor": "0x4E6961",
+    "fgColor": "0xDFE9DC",
+    "spawnType": "NONE",
+    "parent1": "WaterChicken",
+    "parent2": "EmeraldChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 44
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "SoulSandChicken",
+    "enabled": true,
+    "texture": "SoulSandChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:soul_sand"
+    },
+    "bgColor": "0x453125",
+    "fgColor": "0xD52F08",
+    "spawnType": "HELL",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 45
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "ObsidianChicken",
+    "enabled": true,
+    "texture": "ObsidianChicken",
+    "tintColor": "0xFFFFFF",
+    "layItem": {
+      "name": "minecraft:obsidian"
+    },
+    "bgColor": "0x08080E",
+    "fgColor": "0x463A60",
+    "spawnType": "NONE",
+    "parent1": "WaterChicken",
+    "parent2": "LavaChicken",
+    "coefficient": 1.0,
+    "mutationChance": 0.1,
+    "foods": [
+      {
+        "name": "omoshiroikamo:chicken_food",
+        "meta": 46
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+// ===============================================================================
+// Custom Cow configuration file
+// Each entry defines a custom fluid cow
+// ===============================================================================
+// Fields:
+// name       : Cow internal name
+// enabled    : true / false
+// fluid      : { name, amount }
+// bgColor    : Background color (hex)
+// fgColor    : Foreground color (hex)
+// spawnType  : NORMAL, HELL, etc
+// lang       : Array of "lang": "value"
+// ===============================================================================
+
+/*
+[
+  {
+    "name": "CustomWaterCow",
+    "enabled": true,
+    "fluid": {
+      "name": "water",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xAAAAAA",
+    "spawnType": "NORMAL",
+    "lang": [
+      "en_US": "Water Cow"
+    ]
+  }
+]
+*/
+
+// ===============================================================================

@@ -1,0 +1,340 @@
+[
+  {
+    "id": 100,
+    "name": "IronCow",
+    "enabled": true,
+    "fluid": {
+      "name": "iron.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xB8B8B8",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 101,
+    "name": "GoldCow",
+    "enabled": true,
+    "fluid": {
+      "name": "gold.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xFFCC00",
+    "fgColor": "0xFFFF66",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 102,
+    "name": "CopperCow",
+    "enabled": true,
+    "fluid": {
+      "name": "copper.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xCC6600",
+    "fgColor": "0xFF9955",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 103,
+    "name": "TinCow",
+    "enabled": true,
+    "fluid": {
+      "name": "tin.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xCCCCFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 104,
+    "name": "AluminiumCow",
+    "enabled": true,
+    "fluid": {
+      "name": "aluminum.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xDDEEFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 105,
+    "name": "CobaltCow",
+    "enabled": true,
+    "fluid": {
+      "name": "cobalt.molten",
+      "amount": 1000
+    },
+    "bgColor": "0x0022FF",
+    "fgColor": "0x6688FF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "HELL"
+  },
+  {
+    "id": 106,
+    "name": "ArditeCow",
+    "enabled": true,
+    "fluid": {
+      "name": "ardite.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xFF6600",
+    "fgColor": "0xFFAA55",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "HELL"
+  },
+  {
+    "id": 107,
+    "name": "BronzeCow",
+    "enabled": true,
+    "fluid": {
+      "name": "bronze.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xCC8844",
+    "fgColor": "0xFFCC99",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 108,
+    "name": "AlubrassCow",
+    "enabled": true,
+    "fluid": {
+      "name": "aluminumbrass.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xD4B55C",
+    "fgColor": "0xFFE099",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 109,
+    "name": "ManyullynCow",
+    "enabled": true,
+    "fluid": {
+      "name": "manyullyn.molten",
+      "amount": 1000
+    },
+    "bgColor": "0x550088",
+    "fgColor": "0xAA66FF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "HELL"
+  },
+  {
+    "id": 110,
+    "name": "ObsidianCow",
+    "enabled": true,
+    "fluid": {
+      "name": "obsidian.molten",
+      "amount": 1000
+    },
+    "bgColor": "0x1A0F33",
+    "fgColor": "0x3D2A66",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 111,
+    "name": "SteelCow",
+    "enabled": true,
+    "fluid": {
+      "name": "steel.molten",
+      "amount": 1000
+    },
+    "bgColor": "0x555555",
+    "fgColor": "0xAAAAAA",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 112,
+    "name": "GlassCow",
+    "enabled": true,
+    "fluid": {
+      "name": "glass.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 113,
+    "name": "StoneCow",
+    "enabled": true,
+    "fluid": {
+      "name": "stone.seared",
+      "amount": 1000
+    },
+    "bgColor": "0x888888",
+    "fgColor": "0xBBBBBB",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 114,
+    "name": "EmeraldCow",
+    "enabled": true,
+    "fluid": {
+      "name": "emerald.liquid",
+      "amount": 1000
+    },
+    "bgColor": "0x00CC66",
+    "fgColor": "0x66FFAA",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 115,
+    "name": "NickelCow",
+    "enabled": true,
+    "fluid": {
+      "name": "nickel.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xCCCC99",
+    "fgColor": "0xFFFFCC",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 116,
+    "name": "LeadCow",
+    "enabled": true,
+    "fluid": {
+      "name": "lead.molten",
+      "amount": 1000
+    },
+    "bgColor": "0x333366",
+    "fgColor": "0x666699",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 117,
+    "name": "SilverCow",
+    "enabled": true,
+    "fluid": {
+      "name": "silver.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xCCEEFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 118,
+    "name": "ShinyCow",
+    "enabled": true,
+    "fluid": {
+      "name": "platinum.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xE6FFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 119,
+    "name": "InvarCow",
+    "enabled": true,
+    "fluid": {
+      "name": "invar.molten",
+      "amount": 1000
+    },
+    "bgColor": "0x99997A",
+    "fgColor": "0xCCCCAA",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 120,
+    "name": "ElectrumCow",
+    "enabled": true,
+    "fluid": {
+      "name": "electrum.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xFFF2A1",
+    "fgColor": "0xFFFFD6",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 121,
+    "name": "LumiumCow",
+    "enabled": true,
+    "fluid": {
+      "name": "lumium.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFCC",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 122,
+    "name": "SignalumCow",
+    "enabled": true,
+    "fluid": {
+      "name": "signalum.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xCC3300",
+    "fgColor": "0xFF6644",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 123,
+    "name": "MithrilCow",
+    "enabled": true,
+    "fluid": {
+      "name": "mithril.molten",
+      "amount": 1000
+    },
+    "bgColor": "0x99CCFF",
+    "fgColor": "0xCCFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  },
+  {
+    "id": 124,
+    "name": "EnderiumCow",
+    "enabled": true,
+    "fluid": {
+      "name": "enderium.molten",
+      "amount": 1000
+    },
+    "bgColor": "0x006666",
+    "fgColor": "0x33CCCC",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "HELL"
+  },
+  {
+    "id": 125,
+    "name": "PigIronCow",
+    "enabled": true,
+    "fluid": {
+      "name": "pigiron.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xFF99AA",
+    "fgColor": "0xFFCCD5",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL"
+  }
+]

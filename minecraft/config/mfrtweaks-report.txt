@@ -1,0 +1,220 @@
+# MFR Tweaks: what was registered with MineFactory Reloaded this launch.
+# Add a registry name to 'autoBlacklist' in mfrtweaks.cfg to skip it.
+
+[Biomes O' Plenty] (18)
+  log BiomesOPlenty:logs1
+  log BiomesOPlenty:logs2
+  log BiomesOPlenty:logs3
+  log BiomesOPlenty:logs4
+  leaves BiomesOPlenty:leaves1
+  leaves BiomesOPlenty:leaves2
+  leaves BiomesOPlenty:leaves3
+  leaves BiomesOPlenty:leaves4
+  leaves BiomesOPlenty:colorizedLeaves1
+  leaves BiomesOPlenty:colorizedLeaves2
+  leaves BiomesOPlenty:petals
+  leaves BiomesOPlenty:appleLeaves
+  leaves BiomesOPlenty:persimmonLeaves
+  sapling BiomesOPlenty:saplings
+  sapling BiomesOPlenty:colorizedSaplings
+  bamboo BiomesOPlenty:bamboo
+  fruit BiomesOPlenty:appleLeaves
+  fruit BiomesOPlenty:persimmonLeaves
+
+[Et Futurum Requiem] (17)
+  Harvester: sweet berry bush (picks berries, keeps the bush)
+  Fruit Picker: sweet berry bush
+  Planter: sweet berries
+  Fruit Picker: cave_vine
+  Fruit Picker: cave_vine_plant
+  Harvester: bamboo
+  Planter: bamboo
+  Harvester: huge fungus part nether_wart
+  Fertilizer: sweet_berry_bush
+  Fertilizer: bamboo
+  Fertilizer: bamboo_sapling
+  Fertilizer: pink_petals
+  Fertilizer: cave_vine
+  Fertilizer: cave_vine_plant
+  Rancher: brown mooshroom
+  Sludge Boiler: mud, weight 15
+  Laser Drill: ancient debris, weight 4
+
+[Thaumcraft] (1)
+  Harvester leaves Ethereal Blooms alone
+
+[Thaumic Tinkerer] (1)
+  Planter: infused seeds keep their aspect and make infused farmland
+
+[Botania] (4)
+  Harvester: Botania:flower
+  Planter: Botania:flower
+  Harvester: Botania:mushroom
+  Planter: Botania:mushroom
+
+[Netherlicious] (22)
+  Harvester: netherlicious:CrimsonWartCrop
+  Harvester: netherlicious:WarpedWartCrop
+  Harvester: netherlicious:SoggyWartCrop
+  Planter: wart (crimson, warped, soggy)
+  Planter: AbyssalOatSeeds
+  Planter: DevilishMaizeSeeds
+  Harvester: AbyssalOat
+  Fertilizer: AbyssalOat
+  Harvester: DevilishMaize
+  Fertilizer: DevilishMaize
+  Harvester/Fertilizer: ghastly gourd and stem
+  Planter: GhastlyGourdSeeds
+  Harvester/Fruit Picker: hellder berry bush (keeps the bush)
+  Planter: HellderBerrySeeds
+  Harvester: infernal reed
+  Planter: infernal reed
+  Harvester: huge fungus part Wartblock
+  Harvester: huge fungus part ShroomLight
+  Planter: fungi
+  Fertilizer: netherlicious:CrimsonNylium
+  Fertilizer: netherlicious:FoxfireNylium
+  Fertilizer: netherlicious:WarpedNylium
+
+[Harvester: logs] (34)
+  TwilightForest:tile.CinderLog
+  etfuturum:log_stripped
+  etfuturum:log2_stripped
+  etfuturum:bark
+  etfuturum:bark2
+  etfuturum:wood_stripped
+  etfuturum:wood2_stripped
+  etfuturum:bop_log_stripped
+  etfuturum:bop_log_stripped2
+  etfuturum:bop_log_stripped3
+  etfuturum:bop_log_stripped4
+  etfuturum:bop_wood
+  etfuturum:bop_wood2
+  etfuturum:bop_wood3
+  etfuturum:bop_wood4
+  etfuturum:bop_wood_stripped
+  etfuturum:bop_wood_stripped2
+  etfuturum:bop_wood_stripped3
+  etfuturum:bop_wood_stripped4
+  etfuturum:witchery_log_stripped
+  etfuturum:witchery_wood
+  etfuturum:witchery_wood_stripped
+  etfuturum:cherry_log
+  etfuturum:bamboo_block
+  evilcraft:undeadLog
+  netherlicious:Stem
+  netherlicious:Stem2
+  harvestcraft:pamMaple
+  harvestcraft:pamPaperbark
+  harvestcraft:pamCinnamon
+  integrateddynamics:menril_log
+  integrateddynamics:menril_log_filled
+  TaintedMagic:BlockWarpwoodLog
+  netherlicious:FullWood
+
+[Harvester: leaves] (5)
+  TConstruct:slime.leaves
+  HardcoreEnderExpansion:spooky_leaves
+  etfuturum:leaves
+  evilcraft:undeadLeaves
+  integrateddynamics:menril_leaves
+
+[Planter: saplings] (8)
+  TConstruct:slime.sapling
+  Natura:Rare Sapling
+  etfuturum:sapling
+  Forestry:mushroom
+  evilcraft:undeadSapling
+  integrateddynamics:menril_sapling
+  TaintedMagic:BlockWarpwoodSapling
+  Forestry:saplingGE
+
+[Fertilizer: saplings] (6)
+  TConstruct:slime.sapling
+  etfuturum:sapling
+  Forestry:mushroom
+  evilcraft:undeadSapling
+  integrateddynamics:menril_sapling
+  TaintedMagic:BlockWarpwoodSapling
+
+[Harvester: crops] (7)
+  akadaemon:barley_crop
+  BiomesOPlenty:turnip
+  etfuturum:beetroots
+  ThaumicTinkerer:infusedGrainBlock
+  fether:marrow_berry_crop
+  fether:glow_flower_crop
+  utilitiesinexcess:ender_lotus
+
+[Fertilizer: crops] (7)
+  akadaemon:barley_crop
+  BiomesOPlenty:turnip
+  etfuturum:beetroots
+  ThaumicTinkerer:infusedGrainBlock
+  fether:marrow_berry_crop
+  fether:glow_flower_crop
+  utilitiesinexcess:ender_lotus
+
+[Planter: seeds] (6)
+  akadaemon:barley_seeds -> akadaemon:barley_crop
+  BiomesOPlenty:turnipSeeds -> BiomesOPlenty:turnip
+  etfuturum:beetroot_seeds -> etfuturum:beetroots
+  harvestcraft:ediblerootItem -> harvestcraft:pamspiceleafCrop
+  harvestcraft:curryleafItem -> harvestcraft:pamcurryleafCrop
+  utilitiesinexcess:ender_lotus_seed -> utilitiesinexcess:ender_lotus
+
+[Rancher: subclasses skipped (own right-click behaviour)] (3)
+  notenoughpets.Mooshroom_NEP
+  ThaumicHorizons.ChocolateCow
+  TwilightForest.Wild Deer
+
+[Rancher: subclasses] (5)
+  BiomesOPlenty.Rosester ranched as EntityChicken
+  ThaumicHorizons.SelfShearingSheep ranched as EntitySheep
+  ThaumicHorizons.ScholarChicken ranched as EntityChicken
+  ThaumicHorizons.GoldChicken ranched as EntityChicken
+  ThaumicHorizons.ChromaticSheep ranched as EntitySheep
+
+[Blacklisted bosses] (30)
+  DraconicEvolution.EnderDragon: safari-net auto-spawner
+  Thaumcraft.CultistPortal: auto-spawner
+  HardcoreEnderExpansion.EnderDemon: safari-net auto-spawner
+  TwilightForest.Minoshroom: safari-net auto-spawner
+  DraconicEvolution.ChaosGuardian: safari-net auto-spawner
+  HardcoreEnderExpansion.FireFiend: safari-net auto-spawner
+  WitherBoss: auto-spawner
+  TwilightForest.Tower Boss: auto-spawner
+  Thaumcraft.EldritchGolem: auto-spawner
+  TwilightForest.Hydra: auto-spawner
+  GalacticraftMars.CreeperBoss: safari-net auto-spawner
+  Botania.botania:doppleganger: safari-net auto-spawner
+  etfuturum.ender_dragon: safari-net auto-spawner
+  TwilightForest.Knight Phantom: auto-spawner
+  GalacticraftCore.EvolvedSkeletonBoss: safari-net auto-spawner
+  TConstruct.KingSlime: safari-net auto-spawner
+  Thaumcraft.CultistLeader: auto-spawner
+  Thaumcraft.EldritchWarden: auto-spawner
+  HardcoreEnderExpansion.Dragon: safari-net auto-spawner
+  TwilightForest.Questing Ram: auto-spawner
+  TwilightForest.Naga: auto-spawner
+  TwilightForest.HydraHead: auto-spawner
+  HardcoreEnderExpansion.EnderEye: safari-net auto-spawner
+  TwilightForest.King Spider: auto-spawner
+  EnderDragon: auto-spawner
+  TwilightForest.Yeti Boss: auto-spawner
+  TwilightForest.Snow Queen: auto-spawner
+  Thaumcraft.TaintacleGiant: safari-net auto-spawner
+  TwilightForest.Twilight Lich: auto-spawner
+  Botania.botania:pinkWither: safari-net auto-spawner
+
+[Laser Drill: swapped] (5)
+  IC2:blockOreCopper@0 -> ThermalFoundation:Ore@0
+  IC2:blockOreTin@0 -> ThermalFoundation:Ore@1
+  IC2:blockOreLead@0 -> ThermalFoundation:Ore@3
+  Railcraft:ore@0 -> Metallurgy:utility.ore@0
+  Railcraft:ore@1 -> Metallurgy:utility.ore@2
+
+[Laser Drill: added] (3)
+  oreIlmenite (GalacticraftMars:tile.asteroidsBlock@4) weight 20
+  oreChargedCertusQuartz (appliedenergistics2:tile.OreQuartzCharged@0) weight 15
+  oreDraconium (DraconicEvolution:draconiumOre@0) weight 5

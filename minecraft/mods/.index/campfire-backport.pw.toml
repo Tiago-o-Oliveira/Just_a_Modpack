@@ -1,0 +1,19 @@
+filename = 'campfirebackport-1.7.10-1.11.3.jar'
+name = 'Campfire Backport'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.7.10' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.11.3'
+
+[download]
+hash = 'adb0a9982a8d18486e035859dc9f0c653798663a27ada481febeb565952baf6db53b5a879dfb424176b3e46e5664860a1205767be013368dc98ea94180cb9dc9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/yRcrQfWl/versions/faPjmd7J/campfirebackport-1.7.10-1.11.3.jar'
+
+[update.modrinth]
+mod-id = 'yRcrQfWl'
+version = 'faPjmd7J'

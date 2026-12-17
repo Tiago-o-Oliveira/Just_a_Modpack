@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LootGroup category="shipwreck_treasure" loading_mode="OVERRIDE" count_min="3" count_max="6">
+    <loot item="minecraft:iron_ingot" damage="0" weight="90" count_min="1" count_max="5"/>
+    <loot item="minecraft:gold_ingot" damage="0" weight="10" count_min="1" count_max="5"/>
+    <loot item="minecraft:emerald" damage="0" weight="40" count_min="1" count_max="5"/>
+    <loot item="minecraft:diamond" damage="0" weight="5" count_min="1" count_max="1"/>
+    <loot item="minecraft:experience_bottle" damage="0" weight="5" count_min="1" count_max="1"/>
+    <loot item="minecraft:gold_nugget" damage="0" weight="10" count_min="1" count_max="10"/>
+    <loot item="minecraft:dye" damage="4" weight="20" count_min="1" count_max="10"/>
+</LootGroup>

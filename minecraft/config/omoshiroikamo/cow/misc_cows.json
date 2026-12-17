@@ -1,0 +1,1005 @@
+[
+  {
+    "id": 3000,
+    "name": "CowHelium",
+    "enabled": true,
+    "fluid": {
+      "name": "helium",
+      "amount": 1000
+    },
+    "bgColor": "0xF5FFA6",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xF5FFA6",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Helium Cow",
+      "ja_JP": "Helium ウシ"
+    }
+  },
+  {
+    "id": 3001,
+    "name": "CowWitchery:fluidspirit",
+    "enabled": true,
+    "fluid": {
+      "name": "witchery:fluidspirit",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "witchery:fluidspirit Cow",
+      "ja_JP": "witchery:fluidspirit ウシ"
+    }
+  },
+  {
+    "id": 3002,
+    "name": "CowFluiddeath",
+    "enabled": true,
+    "fluid": {
+      "name": "fluiddeath",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Liquid Death Cow",
+      "ja_JP": "Liquid Death ウシ"
+    }
+  },
+  {
+    "id": 3003,
+    "name": "CowLiquid_chorus",
+    "enabled": true,
+    "fluid": {
+      "name": "liquid_chorus",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Liquid Chorus Cow",
+      "ja_JP": "Liquid Chorus ウシ"
+    }
+  },
+  {
+    "id": 3004,
+    "name": "CowSlimeblue",
+    "enabled": true,
+    "fluid": {
+      "name": "slime.blue",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Liquid Blueslime Cow",
+      "ja_JP": "Liquid Blueslime ウシ"
+    }
+  },
+  {
+    "id": 3005,
+    "name": "CowWitchery:hollowtears",
+    "enabled": true,
+    "fluid": {
+      "name": "witchery:hollowtears",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Hollow Tears Cow",
+      "ja_JP": "Hollow Tears ウシ"
+    }
+  },
+  {
+    "id": 3006,
+    "name": "CowForhoney",
+    "enabled": true,
+    "fluid": {
+      "name": "for.honey",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Honey Cow",
+      "ja_JP": "Honey ウシ"
+    }
+  },
+  {
+    "id": 3007,
+    "name": "CowBromine",
+    "enabled": true,
+    "fluid": {
+      "name": "bromine",
+      "amount": 1000
+    },
+    "bgColor": "0x472216",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0x472216",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Bromine Cow",
+      "ja_JP": "Bromine ウシ"
+    }
+  },
+  {
+    "id": 3008,
+    "name": "CowCreosote",
+    "enabled": true,
+    "fluid": {
+      "name": "creosote",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Creosote Oil Cow",
+      "ja_JP": "Creosote Oil ウシ"
+    }
+  },
+  {
+    "id": 3009,
+    "name": "CowMana",
+    "enabled": true,
+    "fluid": {
+      "name": "mana",
+      "amount": 1000
+    },
+    "bgColor": "0x44FFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0x44FFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Mana Cow",
+      "ja_JP": "Mana ウシ"
+    }
+  },
+  {
+    "id": 3010,
+    "name": "CowMenril_resin",
+    "enabled": true,
+    "fluid": {
+      "name": "menril_resin",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Menril Resin Cow",
+      "ja_JP": "Menril Resin ウシ"
+    }
+  },
+  {
+    "id": 3011,
+    "name": "CowBlood",
+    "enabled": true,
+    "fluid": {
+      "name": "blood",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Blood Cow",
+      "ja_JP": "Blood ウシ"
+    }
+  },
+  {
+    "id": 3012,
+    "name": "CowWitchery:brew",
+    "enabled": true,
+    "fluid": {
+      "name": "witchery:brew",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "witchery:brew Cow",
+      "ja_JP": "witchery:brew ウシ"
+    }
+  },
+  {
+    "id": 3013,
+    "name": "CowIce",
+    "enabled": true,
+    "fluid": {
+      "name": "ice",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Crushed Ice Cow",
+      "ja_JP": "Crushed Ice ウシ"
+    }
+  },
+  {
+    "id": 3014,
+    "name": "CowFierymetalmolten",
+    "enabled": true,
+    "fluid": {
+      "name": "fierymetal.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Molten Fiery Metal Cow",
+      "ja_JP": "Molten Fiery Metal ウシ"
+    }
+  },
+  {
+    "id": 3015,
+    "name": "CowArgon",
+    "enabled": true,
+    "fluid": {
+      "name": "argon",
+      "amount": 1000
+    },
+    "bgColor": "0xE1F731",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xE1F731",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Argon Cow",
+      "ja_JP": "Argon ウシ"
+    }
+  },
+  {
+    "id": 3016,
+    "name": "CowHell_blood",
+    "enabled": true,
+    "fluid": {
+      "name": "hell_blood",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Blood Cow",
+      "ja_JP": "Blood ウシ"
+    }
+  },
+  {
+    "id": 3017,
+    "name": "CowQuartzmolten",
+    "enabled": true,
+    "fluid": {
+      "name": "quartz.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Molten Nether Quartz Cow",
+      "ja_JP": "Molten Nether Quartz ウシ"
+    }
+  },
+  {
+    "id": 3018,
+    "name": "CowPoison",
+    "enabled": true,
+    "fluid": {
+      "name": "poison",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Poison Cow",
+      "ja_JP": "Poison ウシ"
+    }
+  },
+  {
+    "id": 3019,
+    "name": "CowShortmead",
+    "enabled": true,
+    "fluid": {
+      "name": "short.mead",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Short Mead Cow",
+      "ja_JP": "Short Mead ウシ"
+    }
+  },
+  {
+    "id": 3020,
+    "name": "CowHydrogen",
+    "enabled": true,
+    "fluid": {
+      "name": "hydrogen",
+      "amount": 1000
+    },
+    "bgColor": "0xB56D92",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xB56D92",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Hydrogen Cow",
+      "ja_JP": "Hydrogen ウシ"
+    }
+  },
+  {
+    "id": 3021,
+    "name": "CowWitchery:fluiddisease",
+    "enabled": true,
+    "fluid": {
+      "name": "witchery:fluiddisease",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "witchery:fluiddisease Cow",
+      "ja_JP": "witchery:fluiddisease ウシ"
+    }
+  },
+  {
+    "id": 3022,
+    "name": "CowWitchery:brewliquid",
+    "enabled": true,
+    "fluid": {
+      "name": "witchery:brewliquid",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "witchery:brewliquid Cow",
+      "ja_JP": "witchery:brewliquid ウシ"
+    }
+  },
+  {
+    "id": 3023,
+    "name": "CowChlorine",
+    "enabled": true,
+    "fluid": {
+      "name": "chlorine",
+      "amount": 1000
+    },
+    "bgColor": "0x265A5A",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0x265A5A",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Chlorine Cow",
+      "ja_JP": "Chlorine ウシ"
+    }
+  },
+  {
+    "id": 3024,
+    "name": "CowBioethanol",
+    "enabled": true,
+    "fluid": {
+      "name": "bioethanol",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Ethanol Cow",
+      "ja_JP": "Ethanol ウシ"
+    }
+  },
+  {
+    "id": 3025,
+    "name": "CowEndergoo",
+    "enabled": true,
+    "fluid": {
+      "name": "endergoo",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Ender Goo Cow",
+      "ja_JP": "Ender Goo ウシ"
+    }
+  },
+  {
+    "id": 3026,
+    "name": "CowLiquidcrystal",
+    "enabled": true,
+    "fluid": {
+      "name": "liquidcrystal",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "liquidcrystal Cow",
+      "ja_JP": "liquidcrystal ウシ"
+    }
+  },
+  {
+    "id": 3027,
+    "name": "CowEnder",
+    "enabled": true,
+    "fluid": {
+      "name": "ender",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Liquid Ender Cow",
+      "ja_JP": "Liquid Ender ウシ"
+    }
+  },
+  {
+    "id": 3028,
+    "name": "CowHoney",
+    "enabled": true,
+    "fluid": {
+      "name": "honey",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Honey Cow",
+      "ja_JP": "Honey ウシ"
+    }
+  },
+  {
+    "id": 3029,
+    "name": "CowMilk",
+    "enabled": true,
+    "fluid": {
+      "name": "milk",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Milk Cow",
+      "ja_JP": "Milk ウシ"
+    }
+  },
+  {
+    "id": 3030,
+    "name": "CowNeon",
+    "enabled": true,
+    "fluid": {
+      "name": "neon",
+      "amount": 1000
+    },
+    "bgColor": "0x11E8F7",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0x11E8F7",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Neon Cow",
+      "ja_JP": "Neon ウシ"
+    }
+  },
+  {
+    "id": 3031,
+    "name": "CowGlue",
+    "enabled": true,
+    "fluid": {
+      "name": "glue",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Glue Cow",
+      "ja_JP": "Glue ウシ"
+    }
+  },
+  {
+    "id": 3032,
+    "name": "CowXenon",
+    "enabled": true,
+    "fluid": {
+      "name": "xenon",
+      "amount": 1000
+    },
+    "bgColor": "0x3029F2",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0x3029F2",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Xenon Cow",
+      "ja_JP": "Xenon ウシ"
+    }
+  },
+  {
+    "id": 3033,
+    "name": "CowAlumitemolten",
+    "enabled": true,
+    "fluid": {
+      "name": "alumite.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Molten Alumite Cow",
+      "ja_JP": "Molten Alumite ウシ"
+    }
+  },
+  {
+    "id": 3034,
+    "name": "CowFiery_essence",
+    "enabled": true,
+    "fluid": {
+      "name": "fiery_essence",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Fiery Essence Cow",
+      "ja_JP": "Fiery Essence ウシ"
+    }
+  },
+  {
+    "id": 3035,
+    "name": "CowBiomass",
+    "enabled": true,
+    "fluid": {
+      "name": "biomass",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Biomass Cow",
+      "ja_JP": "Biomass ウシ"
+    }
+  },
+  {
+    "id": 3036,
+    "name": "CowFluxgoo",
+    "enabled": true,
+    "fluid": {
+      "name": "fluxgoo",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Flux Goo Cow",
+      "ja_JP": "Flux Goo ウシ"
+    }
+  },
+  {
+    "id": 3037,
+    "name": "CowSeedoil",
+    "enabled": true,
+    "fluid": {
+      "name": "seedoil",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Seed Oil Cow",
+      "ja_JP": "Seed Oil ウシ"
+    }
+  },
+  {
+    "id": 3038,
+    "name": "CowCarbon_dioxide",
+    "enabled": true,
+    "fluid": {
+      "name": "carbon_dioxide",
+      "amount": 1000
+    },
+    "bgColor": "0x969696",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0x969696",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Carbon Dioxide Cow",
+      "ja_JP": "Carbon Dioxide ウシ"
+    }
+  },
+  {
+    "id": 3039,
+    "name": "CowNitrogen",
+    "enabled": true,
+    "fluid": {
+      "name": "nitrogen",
+      "amount": 1000
+    },
+    "bgColor": "0xB5A979",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xB5A979",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Nitrogen Cow",
+      "ja_JP": "Nitrogen ウシ"
+    }
+  },
+  {
+    "id": 3040,
+    "name": "CowMead",
+    "enabled": true,
+    "fluid": {
+      "name": "mead",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Mead Cow",
+      "ja_JP": "Mead ウシ"
+    }
+  },
+  {
+    "id": 3041,
+    "name": "CowRadon",
+    "enabled": true,
+    "fluid": {
+      "name": "radon",
+      "amount": 1000
+    },
+    "bgColor": "0xFF26D4",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFF26D4",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Radon Cow",
+      "ja_JP": "Radon ウシ"
+    }
+  },
+  {
+    "id": 3042,
+    "name": "CowAstatine",
+    "enabled": true,
+    "fluid": {
+      "name": "astatine",
+      "amount": 1000
+    },
+    "bgColor": "0x4A871E",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0x4A871E",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Astatine Cow",
+      "ja_JP": "Astatine ウシ"
+    }
+  },
+  {
+    "id": 3043,
+    "name": "CowGlass",
+    "enabled": true,
+    "fluid": {
+      "name": "glass",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Liquid Glass Cow",
+      "ja_JP": "Liquid Glass ウシ"
+    }
+  },
+  {
+    "id": 3044,
+    "name": "CowFluorine",
+    "enabled": true,
+    "fluid": {
+      "name": "fluorine",
+      "amount": 1000
+    },
+    "bgColor": "0x5CCBED",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0x5CCBED",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Fluorine Cow",
+      "ja_JP": "Fluorine ウシ"
+    }
+  },
+  {
+    "id": 3045,
+    "name": "CowKrypton",
+    "enabled": true,
+    "fluid": {
+      "name": "krypton",
+      "amount": 1000
+    },
+    "bgColor": "0xD66F09",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xD66F09",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Krypton Cow",
+      "ja_JP": "Krypton ウシ"
+    }
+  },
+  {
+    "id": 3046,
+    "name": "CowEvilcraftpoison",
+    "enabled": true,
+    "fluid": {
+      "name": "evilcraftpoison",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Poison Cow",
+      "ja_JP": "Poison ウシ"
+    }
+  },
+  {
+    "id": 3047,
+    "name": "CowOxygen",
+    "enabled": true,
+    "fluid": {
+      "name": "oxygen",
+      "amount": 1000
+    },
+    "bgColor": "0x2F5F77",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0x2F5F77",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Oxygen Cow",
+      "ja_JP": "Oxygen ウシ"
+    }
+  },
+  {
+    "id": 3048,
+    "name": "CowWitchery:brewgas",
+    "enabled": true,
+    "fluid": {
+      "name": "witchery:brewgas",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "witchery:brewgas Cow",
+      "ja_JP": "witchery:brewgas ウシ"
+    }
+  },
+  {
+    "id": 3049,
+    "name": "CowFluidpure",
+    "enabled": true,
+    "fluid": {
+      "name": "fluidpure",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Purifying Fluid Cow",
+      "ja_JP": "Purifying Fluid ウシ"
+    }
+  },
+  {
+    "id": 3050,
+    "name": "CowOganesson",
+    "enabled": true,
+    "fluid": {
+      "name": "oganesson",
+      "amount": 1000
+    },
+    "bgColor": "0x0D0085",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0x0D0085",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Oganesson Cow",
+      "ja_JP": "Oganesson ウシ"
+    }
+  },
+  {
+    "id": 3051,
+    "name": "CowXpjuice",
+    "enabled": true,
+    "fluid": {
+      "name": "xpjuice",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Liquid XP Cow",
+      "ja_JP": "Liquid XP ウシ"
+    }
+  },
+  {
+    "id": 3052,
+    "name": "CowIodine",
+    "enabled": true,
+    "fluid": {
+      "name": "iodine",
+      "amount": 1000
+    },
+    "bgColor": "0x1E0D45",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0x1E0D45",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Iodine Cow",
+      "ja_JP": "Iodine ウシ"
+    }
+  },
+  {
+    "id": 3053,
+    "name": "CowLifeessence",
+    "enabled": true,
+    "fluid": {
+      "name": "lifeessence",
+      "amount": 1000
+    },
+    "bgColor": "0xEEEEEE",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xEEEEEE",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Life Essence Cow",
+      "ja_JP": "Life Essence ウシ"
+    }
+  },
+  {
+    "id": 3054,
+    "name": "CowEvilcraftblood",
+    "enabled": true,
+    "fluid": {
+      "name": "evilcraftblood",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Blood Cow",
+      "ja_JP": "Blood ウシ"
+    }
+  },
+  {
+    "id": 3055,
+    "name": "CowKnightmetalmolten",
+    "enabled": true,
+    "fluid": {
+      "name": "knightmetal.molten",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Molten Knightmetal Cow",
+      "ja_JP": "Molten Knightmetal ウシ"
+    }
+  },
+  {
+    "id": 3056,
+    "name": "CowJuice",
+    "enabled": true,
+    "fluid": {
+      "name": "juice",
+      "amount": 1000
+    },
+    "bgColor": "0xFFFFFF",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xFFFFFF",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Fruit Juice Cow",
+      "ja_JP": "Fruit Juice ウシ"
+    }
+  },
+  {
+    "id": 3057,
+    "name": "CowEthanol",
+    "enabled": true,
+    "fluid": {
+      "name": "ethanol",
+      "amount": 1000
+    },
+    "bgColor": "0xAA6600",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xAA6600",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Ethanol Cow",
+      "ja_JP": "Ethanol ウシ"
+    }
+  },
+  {
+    "id": 3058,
+    "name": "CowTennessine",
+    "enabled": true,
+    "fluid": {
+      "name": "tennessine",
+      "amount": 1000
+    },
+    "bgColor": "0xAB9715",
+    "fgColor": "0xFFFFFF",
+    "tintColor": "0xAB9715",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Tennessine Cow",
+      "ja_JP": "Tennessine ウシ"
+    }
+  }
+]

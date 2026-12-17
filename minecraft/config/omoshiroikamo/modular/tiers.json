@@ -1,0 +1,116 @@
+{
+  "tiers": [
+    {
+      "id": 0,
+      "displayName": {
+        "en_US": "Standard",
+        "ja_JP": "標準的な"
+      }
+    },
+    {
+      "id": 1,
+      "displayName": {
+        "en_US": "Improved",
+        "ja_JP": "改良型の"
+      }
+    },
+    {
+      "id": 2,
+      "displayName": {
+        "en_US": "Revolutionary",
+        "ja_JP": "革命的な"
+      }
+    },
+    {
+      "id": 3,
+      "displayName": {
+        "en_US": "Exotic",
+        "ja_JP": "異形の"
+      }
+    },
+    {
+      "id": 4,
+      "displayName": {
+        "en_US": "Excellent",
+        "ja_JP": "優れた"
+      }
+    },
+    {
+      "id": 5,
+      "displayName": {
+        "en_US": "Ultimate",
+        "ja_JP": "究極の"
+      }
+    },
+    {
+      "id": 6,
+      "displayName": {
+        "en_US": "Paradox-Contained",
+        "ja_JP": "矛盾を孕んだ"
+      }
+    },
+    {
+      "id": 7,
+      "displayName": {
+        "en_US": "Void Manipulating",
+        "ja_JP": "虚空を操る"
+      }
+    },
+    {
+      "id": 8,
+      "displayName": {
+        "en_US": "Beyond Imaginally",
+        "ja_JP": "想像を超えた"
+      }
+    },
+    {
+      "id": 9,
+      "displayName": {
+        "en_US": "Deep-Space Technical",
+        "ja_JP": "深宇宙技術の"
+      }
+    },
+    {
+      "id": 10,
+      "displayName": {
+        "en_US": "Optically Perfect",
+        "ja_JP": "光学的に完璧な"
+      }
+    },
+    {
+      "id": 11,
+      "displayName": {
+        "en_US": "Antigravity",
+        "ja_JP": "反重力の"
+      }
+    },
+    {
+      "id": 12,
+      "displayName": {
+        "en_US": "Cosmically Best",
+        "ja_JP": "宇宙で最も優れた"
+      }
+    },
+    {
+      "id": 13,
+      "displayName": {
+        "en_US": "Everlasting Guilty",
+        "ja_JP": "永遠のギルティ"
+      }
+    },
+    {
+      "id": 14,
+      "displayName": {
+        "en_US": "Dimensionally Transcendent",
+        "ja_JP": "次元を超越した"
+      }
+    },
+    {
+      "id": 15,
+      "displayName": {
+        "en_US": "Magnetohydrodynamically Constrained",
+        "ja_JP": "磁気流体力学的に制御された"
+      }
+    }
+  ]
+}

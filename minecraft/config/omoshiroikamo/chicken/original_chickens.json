@@ -1,0 +1,46 @@
+// This file is for custom chicken settings.
+// You can add original chicken by writing format below.
+// name : Chicken's name
+// texture : Texture path. Same name file for model and item
+// overlay Texture : If you use auto generated texture, write default. Same name file for model and item
+// tintcolor : Color that base texture is tinted. Same color for model and item
+// color border : Spawn egg color
+// color center : Spawn egg color
+// coefficient : Scale time to lay an egg. 0.01 ~ 100
+// lay item : Item that chicken produce. Amount is 1 ~ 64
+// drop item : Item that chicken drops when killed. Amount is 1 ~ 64
+// enabled : Enable or disable
+// parent : Parent chickens name. Empty if it's base chicken.
+// spawn type : Choose NONE, NORMAL, SNOW, HELL
+// lang : If you use language other than english, you can add
+// ===============================================================================
+/*
+[
+  {
+    "name": "ExampleRedChicken",
+    "texture": "base_chicken",
+    "textureOverlay": "base_chicken_overlay",
+    "tintColor": "0xFF0000",
+    "colorBorder": "0xFF0000",
+    "colorCenter": "0x800000",
+    "coefficient": 1.0,
+    "layItem": {
+      "ore": "dustRedstone",
+      "amount": 1
+    },
+    "dropItem": {
+      "name": "minecraft:redstone",
+      "amount": 1,
+      "meta": 0
+    },
+    "enabled": true,
+    "parent1": "WhiteChicken",
+    "parent2": "RedChicken",
+    "spawnType": "NORMAL",
+    "lang": {
+      "en_US": "Red Chicken"
+    }
+  }
+]
+*/
+// ===============================================================================

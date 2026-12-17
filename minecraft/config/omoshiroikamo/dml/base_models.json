@@ -1,0 +1,442 @@
+[
+  {
+    "id": 0,
+    "displayName": "Blaze",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/blaze",
+    "simulationRFCost": 256,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_blaze",
+    "craftingStrings": [
+      "minecraft:blaze_powder"
+    ],
+    "livingMatter": "hellish",
+    "deepLearnerDisplay": {
+      "entityDisplay": "Blaze",
+      "numberOfHearts": 10.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.blaze.1",
+        "dml.trivia.blaze.2"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:blaze_rod",
+        "amount": 22
+      }
+    ],
+    "associatedMobs": [
+      "Blaze"
+    ]
+  },
+  {
+    "id": 1,
+    "displayName": "Creeper",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/creeper",
+    "simulationRFCost": 80,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_creeper",
+    "craftingStrings": [
+      "minecraft:gunpowder"
+    ],
+    "livingMatter": "overworldian",
+    "deepLearnerDisplay": {
+      "entityDisplay": "Creeper",
+      "numberOfHearts": 10.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.creeper.1"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:gunpowder",
+        "amount": 64
+      },
+      {
+        "name": "minecraft:skull",
+        "amount": 6,
+        "meta": 4
+      }
+    ],
+    "associatedMobs": [
+      "Creeper"
+    ]
+  },
+  {
+    "id": 2,
+    "displayName": "Ender Dragon",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/dragon",
+    "simulationRFCost": 2560,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_dragon",
+    "craftingStrings": [
+      "minecraft:dragon_egg"
+    ],
+    "livingMatter": "extraterrestrial",
+    "deepLearnerDisplay": {
+      "entityDisplay": "EnderDragon",
+      "numberOfHearts": 100.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.dragon.1",
+        "dml.trivia.dragon.2"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:dragon_egg"
+      }
+    ],
+    "associatedMobs": [
+      "EnderDragon"
+    ]
+  },
+  {
+    "id": 3,
+    "displayName": "Enderman",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/enderman",
+    "simulationRFCost": 512,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_enderman",
+    "craftingStrings": [
+      "minecraft:ender_pearl"
+    ],
+    "livingMatter": "extraterrestrial",
+    "deepLearnerDisplay": {
+      "entityDisplay": "Enderman",
+      "numberOfHearts": 20.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.enderman.1",
+        "dml.trivia.enderman.2"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:ender_pearl",
+        "amount": 6
+      }
+    ],
+    "associatedMobs": [
+      "Enderman",
+      "etfuturum.endermite"
+    ]
+  },
+  {
+    "id": 4,
+    "displayName": "Ghast",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/ghast",
+    "simulationRFCost": 372,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_ghast",
+    "craftingStrings": [
+      "minecraft:ghast_tear"
+    ],
+    "livingMatter": "hellish",
+    "deepLearnerDisplay": {
+      "entityDisplay": "Ghast",
+      "numberOfHearts": 10.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.ghast.1"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:ghast_tear",
+        "amount": 8
+      }
+    ],
+    "associatedMobs": [
+      "Ghast"
+    ]
+  },
+  {
+    "id": 5,
+    "displayName": "Skeleton",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/skeleton",
+    "simulationRFCost": 80,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_skeleton",
+    "craftingStrings": [
+      "minecraft:bone"
+    ],
+    "livingMatter": "overworldian",
+    "deepLearnerDisplay": {
+      "entityDisplay": "Skeleton",
+      "numberOfHearts": 10.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.skeleton.1",
+        "dml.trivia.skeleton.2"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:bone",
+        "amount": 64
+      },
+      {
+        "name": "minecraft:arrow",
+        "amount": 64
+      },
+      {
+        "name": "minecraft:skull",
+        "amount": 6
+      }
+    ],
+    "associatedMobs": [
+      "Skeleton",
+      "TwilightForest.Skeleton Druid"
+    ]
+  },
+  {
+    "id": 6,
+    "displayName": "Slime",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/slime",
+    "simulationRFCost": 150,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_slime",
+    "craftingStrings": [
+      "minecraft:slime_ball"
+    ],
+    "livingMatter": "overworldian",
+    "deepLearnerDisplay": {
+      "entityDisplay": "Slime",
+      "numberOfHearts": 8.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.slime.1",
+        "dml.trivia.slime.2",
+        "dml.trivia.slime.3"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:slime_ball",
+        "amount": 32
+      }
+    ],
+    "associatedMobs": [
+      "Slime",
+      "LavaSlime"
+    ]
+  },
+  {
+    "id": 7,
+    "displayName": "Spider",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/spider",
+    "simulationRFCost": 80,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_spider",
+    "craftingStrings": [
+      "minecraft:spider_eye"
+    ],
+    "livingMatter": "overworldian",
+    "deepLearnerDisplay": {
+      "entityDisplay": "Spider",
+      "numberOfHearts": 8.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.spider.1",
+        "dml.trivia.spider.2"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:spider_eye",
+        "amount": 16
+      },
+      {
+        "name": "minecraft:string",
+        "amount": 64
+      },
+      {
+        "name": "minecraft:web",
+        "amount": 8
+      }
+    ],
+    "associatedMobs": [
+      "Spider",
+      "CaveSpider",
+      "TwilightForest.Swarm Spider",
+      "TwilightForest.Hedge Spider",
+      "TwilightForest.King Spider"
+    ]
+  },
+  {
+    "id": 8,
+    "displayName": "Witch",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/witch",
+    "simulationRFCost": 120,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_witch",
+    "craftingStrings": [
+      "minecraft:glass_bottle"
+    ],
+    "livingMatter": "overworldian",
+    "deepLearnerDisplay": {
+      "entityDisplay": "Witch",
+      "numberOfHearts": 13.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.witch.1",
+        "dml.trivia.witch.2",
+        "dml.trivia.witch.3"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:redstone",
+        "amount": 32
+      },
+      {
+        "name": "minecraft:glowstone_dust",
+        "amount": 32
+      },
+      {
+        "name": "minecraft:sugar",
+        "amount": 64
+      }
+    ],
+    "associatedMobs": [
+      "Witch"
+    ]
+  },
+  {
+    "id": 9,
+    "displayName": "Wither",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/wither",
+    "simulationRFCost": 2048,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_wither",
+    "craftingStrings": [
+      "minecraft:nether_star"
+    ],
+    "livingMatter": "extraterrestrial",
+    "deepLearnerDisplay": {
+      "entityDisplay": "WitherBoss",
+      "numberOfHearts": 150.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.wither.1",
+        "dml.trivia.wither.2"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:nether_star",
+        "amount": 3
+      }
+    ],
+    "associatedMobs": [
+      "WitherBoss"
+    ]
+  },
+  {
+    "id": 10,
+    "displayName": "Wither Skeleton",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/wither_skeleton",
+    "simulationRFCost": 880,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_wither_skeleton",
+    "craftingStrings": [
+      "minecraft:skull,1,1"
+    ],
+    "livingMatter": "hellish",
+    "deepLearnerDisplay": {
+      "entityDisplay": "witherSkeleton",
+      "numberOfHearts": 10.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.wither_skeleton.1",
+        "dml.trivia.wither_skeleton.2"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:skull",
+        "amount": 18,
+        "meta": 1
+      },
+      {
+        "name": "minecraft:coal",
+        "amount": 64
+      }
+    ],
+    "associatedMobs": [
+      "witherSkeleton"
+    ]
+  },
+  {
+    "id": 11,
+    "displayName": "Zombie",
+    "enabled": true,
+    "texture": "omoshiroikamo:dml/model/base/zombie",
+    "simulationRFCost": 80,
+    "pristineTexture": "omoshiroikamo:dml/pristine/base/pristine_matter_zombie",
+    "craftingStrings": [
+      "minecraft:rotten_flesh"
+    ],
+    "livingMatter": "overworldian",
+    "deepLearnerDisplay": {
+      "entityDisplay": "Zombie",
+      "numberOfHearts": 10.0,
+      "interfaceScale": 1.0,
+      "interfaceOffsetX": 0,
+      "interfaceOffsetY": 0,
+      "mobTrivia": [
+        "dml.trivia.zombie.1",
+        "dml.trivia.zombie.2"
+      ]
+    },
+    "lootItems": [
+      {
+        "name": "minecraft:rotten_flesh",
+        "amount": 64
+      },
+      {
+        "name": "minecraft:iron_ingot",
+        "amount": 16
+      },
+      {
+        "name": "minecraft:carrot",
+        "amount": 32
+      },
+      {
+        "name": "minecraft:potato",
+        "amount": 32
+      }
+    ],
+    "associatedMobs": [
+      "Zombie",
+      "etfuturum.husk",
+      "PigZombie",
+      "TwilightForest.Loyal Zombie",
+      "etfuturum.villager_zombie"
+    ]
+  }
+]

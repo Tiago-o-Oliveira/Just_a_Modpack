@@ -1,0 +1,290 @@
+[
+  {
+    "name": "default",
+    "mappings": {
+      "Q": {
+        "block": "omoshiroikamo:solar_array:0"
+      },
+      "A": {
+        "blocks": [
+          "omoshiroikamo:modifier_null:0",
+          "omoshiroikamo:modifier_piezo:0"
+        ]
+      },
+      "F": {
+        "block": "omoshiroikamo:basalt_structure:*"
+      },
+      "_": {
+        "block": "air"
+      },
+      "G": {
+        "blocks": [
+          "omoshiroikamo:solar_cell:0",
+          "omoshiroikamo:solar_cell:1",
+          "omoshiroikamo:solar_cell:2",
+          "omoshiroikamo:solar_cell:3",
+          "omoshiroikamo:solar_cell:4",
+          "omoshiroikamo:solar_cell:5"
+        ]
+      }
+    }
+  },
+  {
+    "name": "solarArrayTier1",
+    "tier": 1,
+    "layers": [
+      {
+        "name": "layer0",
+        "rows": [
+          "FFFFF",
+          "FGGGF",
+          "FGGGF",
+          "FGGGF",
+          "FFFFF"
+        ]
+      },
+      {
+        "name": "layer1",
+        "rows": [
+          "     ",
+          " A A ",
+          "  Q  ",
+          " A A ",
+          "     "
+        ]
+      }
+    ],
+    "mappings": {
+      "F": {
+        "block": "omoshiroikamo:basalt_structure:0"
+      }
+    },
+    "defaultFacing": "UP",
+    "modVersion": "26.09.20.0"
+  },
+  {
+    "name": "solarArrayTier2",
+    "tier": 2,
+    "layers": [
+      {
+        "name": "layer0",
+        "rows": [
+          "FFFFFFF",
+          "FGGGGGF",
+          "FGGGGGF",
+          "FGGGGGF",
+          "FGGGGGF",
+          "FGGGGGF",
+          "FFFFFFF"
+        ]
+      },
+      {
+        "name": "layer1",
+        "rows": [
+          "       ",
+          "       ",
+          "  A A  ",
+          "   Q   ",
+          "  A A  ",
+          "       ",
+          "       "
+        ]
+      }
+    ],
+    "mappings": {
+      "F": {
+        "block": "omoshiroikamo:basalt_structure:1"
+      }
+    },
+    "defaultFacing": "UP",
+    "modVersion": "26.09.20.0"
+  },
+  {
+    "name": "solarArrayTier3",
+    "tier": 3,
+    "layers": [
+      {
+        "name": "layer0",
+        "rows": [
+          "FFFFFFFFF",
+          "FGGGGGGGF",
+          "FGGGGGGGF",
+          "FGGGGGGGF",
+          "FGGGGGGGF",
+          "FGGGGGGGF",
+          "FGGGGGGGF",
+          "FGGGGGGGF",
+          "FFFFFFFFF"
+        ]
+      },
+      {
+        "name": "layer1",
+        "rows": [
+          "         ",
+          "         ",
+          "   A A   ",
+          "  A   A  ",
+          "    Q    ",
+          "  A   A  ",
+          "   A A   ",
+          "         ",
+          "         "
+        ]
+      }
+    ],
+    "mappings": {
+      "F": {
+        "block": "omoshiroikamo:basalt_structure:2"
+      }
+    },
+    "defaultFacing": "UP",
+    "modVersion": "26.09.20.0"
+  },
+  {
+    "name": "solarArrayTier4",
+    "tier": 4,
+    "layers": [
+      {
+        "name": "layer0",
+        "rows": [
+          "FFFFFFFFFFF",
+          "FGGGGGGGGGF",
+          "FGGGGGGGGGF",
+          "FGGGGGGGGGF",
+          "FGGGGGGGGGF",
+          "FGGGGGGGGGF",
+          "FGGGGGGGGGF",
+          "FGGGGGGGGGF",
+          "FGGGGGGGGGF",
+          "FGGGGGGGGGF",
+          "FFFFFFFFFFF"
+        ]
+      },
+      {
+        "name": "layer1",
+        "rows": [
+          "           ",
+          "           ",
+          "           ",
+          "    A A    ",
+          "   A   A   ",
+          "     Q     ",
+          "   A   A   ",
+          "    A A    ",
+          "           ",
+          "           ",
+          "           "
+        ]
+      }
+    ],
+    "mappings": {
+      "F": {
+        "block": "omoshiroikamo:basalt_structure:3"
+      }
+    },
+    "defaultFacing": "UP",
+    "modVersion": "26.09.20.0"
+  },
+  {
+    "name": "solarArrayTier5",
+    "tier": 5,
+    "layers": [
+      {
+        "name": "layer0",
+        "rows": [
+          "FFFFFFFFFFFFF",
+          "FGGGGGGGGGGGF",
+          "FGGGGGGGGGGGF",
+          "FGGGGGGGGGGGF",
+          "FGGGGGGGGGGGF",
+          "FGGGGGGGGGGGF",
+          "FGGGGGGGGGGGF",
+          "FGGGGGGGGGGGF",
+          "FGGGGGGGGGGGF",
+          "FGGGGGGGGGGGF",
+          "FGGGGGGGGGGGF",
+          "FGGGGGGGGGGGF",
+          "FFFFFFFFFFFFF"
+        ]
+      },
+      {
+        "name": "layer1",
+        "rows": [
+          "             ",
+          "             ",
+          "             ",
+          "             ",
+          "    AA AA    ",
+          "    A   A    ",
+          "      Q      ",
+          "    A   A    ",
+          "    AA AA    ",
+          "             ",
+          "             ",
+          "             ",
+          "             "
+        ]
+      }
+    ],
+    "mappings": {
+      "F": {
+        "block": "omoshiroikamo:basalt_structure:4"
+      }
+    },
+    "defaultFacing": "UP",
+    "modVersion": "26.09.20.0"
+  },
+  {
+    "name": "solarArrayTier6",
+    "tier": 6,
+    "layers": [
+      {
+        "name": "layer0",
+        "rows": [
+          "FFFFFFFFFFFFFFF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FGGGGGGGGGGGGGF",
+          "FFFFFFFFFFFFFFF"
+        ]
+      },
+      {
+        "name": "layer1",
+        "rows": [
+          "               ",
+          "               ",
+          "               ",
+          "               ",
+          "               ",
+          "     AA AA     ",
+          "     A   A     ",
+          "       Q       ",
+          "     A   A     ",
+          "     AA AA     ",
+          "               ",
+          "               ",
+          "               ",
+          "               ",
+          "               "
+        ]
+      }
+    ],
+    "mappings": {
+      "F": {
+        "block": "omoshiroikamo:basalt_structure:5"
+      }
+    },
+    "defaultFacing": "UP",
+    "modVersion": "26.09.20.0"
+  }
+]
