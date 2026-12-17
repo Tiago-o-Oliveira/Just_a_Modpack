@@ -1,27 +1,48 @@
-minecraft/.healer.log
-minecraft/1213309934
-minecraft/BotaniaVars.dat
-minecraft/TCNodeTracker
-minecraft/XaeroWaypoints
-minecraft/XaeroWaypoints_BACKUP032021
-minecraft/XaeroWorldMap
-minecraft/angelica
-minecraft/bettercrashes-stackdeobfuscator-methods.csv
-minecraft/blueprints
-minecraft/catframenotifications.json
-minecraft/coremods
-minecraft/coretweaks
-minecraft/datapacks
-minecraft/falsepattern
-minecraft/fonts
-minecraft/localdata
-minecraft/natives
-minecraft/nestedmods
-minecraft/saves
-minecraft/schematics
-minecraft/screenshots
-minecraft/serverutilities
-minecraft/shaderpacks
-minecraft/texturepacks
-minecraft/wayfarmap
-minecraft/logs
+# Worlds and player data
+saves/
+backups/
+screenshots/
+journeymap/data/
+journeymap/backups/
+mapwriter_*/
+.minecraft/saves/
+
+# Logs and crashes
+logs/
+crash-reports/
+*.log
+*.log.gz
+
+# Caches and generated files
+asm/
+.mixin.out/
+cache/
+.cache/
+texturepacks-mp-cache/
+resourcepacks/*.cache
+CustomDISkins/
+local/
+mods/.cache/
+mods/memory_repo/
+*.bak
+*.tmp
+
+# Personal client settings
+options.txt
+optionsof.txt
+optionsshaders.txt
+servers.dat
+servers.dat_old
+usercache.json
+usernamecache.json
+launcher_profiles.json
+hotbar.nbt
+
+# Shaders (usually big, per user)
+shaderpacks/
+
+# Launcher and OS junk
+instance.cfg
+.DS_Store
+Thumbs.db
+desktop.ini
