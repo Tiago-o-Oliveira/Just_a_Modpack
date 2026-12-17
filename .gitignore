@@ -23,4 +23,5 @@ minecraft/screenshots
 minecraft/serverutilities
 minecraft/shaderpacks
 minecraft/texturepacks
-minecraft/wayfarmap/*
+minecraft/wayfarmap
+minecraft/logs
