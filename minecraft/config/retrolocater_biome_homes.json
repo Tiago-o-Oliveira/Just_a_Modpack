@@ -1,0 +1,16 @@
+{
+  "_comment": [
+    "Optional biome-to-dimension overrides for Retro Locator Almanac (layered on top of the built-in table).",
+    "Built-in entries stay in code so mod updates take effect automatically; add only extra mods or fixes here.",
+    "Dimension names are lowercased with spaces as underscores (e.g. \"overworld\", \"nether\", \"the_end\", \"twilight_forest\").",
+    "Set a biome or mod value to \"\" (empty string) to hide it from all dimensions.",
+    "Re-entering a world reloads this file."
+  ],
+  "modDimensions": {},
+  "modHomes": {},
+  "biomeDimensions": {},
+  "selfNamedDimensions": [],
+  "fullyKnownDimensions": [],
+  "neverGenerated": [],
+  "unlocatable": []
+}

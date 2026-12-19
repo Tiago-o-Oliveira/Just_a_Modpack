@@ -137,45 +137,57 @@
   integrateddynamics:menril_sapling
   TaintedMagic:BlockWarpwoodSapling
 
-[Harvester: crops] (7)
+[Harvester: crops] (12)
   akadaemon:barley_crop
   BiomesOPlenty:turnip
   etfuturum:beetroots
   ThaumicTinkerer:infusedGrainBlock
+  farmersdelight:cabbages
+  farmersdelight:tomatoes
+  farmersdelight:onions
+  farmersdelight:rice_upper_crop
+  farmersdelight:wild_rice_upper
   fether:marrow_berry_crop
   fether:glow_flower_crop
   utilitiesinexcess:ender_lotus
 
-[Fertilizer: crops] (7)
+[Fertilizer: crops] (12)
   akadaemon:barley_crop
   BiomesOPlenty:turnip
   etfuturum:beetroots
   ThaumicTinkerer:infusedGrainBlock
+  farmersdelight:cabbages
+  farmersdelight:tomatoes
+  farmersdelight:onions
+  farmersdelight:rice_upper_crop
+  farmersdelight:wild_rice_upper
   fether:marrow_berry_crop
   fether:glow_flower_crop
   utilitiesinexcess:ender_lotus
 
-[Planter: seeds] (6)
+[Planter: seeds] (8)
   akadaemon:barley_seeds -> akadaemon:barley_crop
   BiomesOPlenty:turnipSeeds -> BiomesOPlenty:turnip
   etfuturum:beetroot_seeds -> etfuturum:beetroots
   harvestcraft:ediblerootItem -> harvestcraft:pamspiceleafCrop
   harvestcraft:curryleafItem -> harvestcraft:pamcurryleafCrop
+  farmersdelight:cabbage_seeds -> farmersdelight:cabbages
+  farmersdelight:tomato_seeds -> farmersdelight:tomatoes
   utilitiesinexcess:ender_lotus_seed -> utilitiesinexcess:ender_lotus
 
-[Rancher: subclasses skipped (own right-click behaviour)] (3)
-  notenoughpets.Mooshroom_NEP
-  ThaumicHorizons.ChocolateCow
-  TwilightForest.Wild Deer
-
 [Rancher: subclasses] (5)
+  ThaumicHorizons.ChromaticSheep ranched as EntitySheep
+  ThaumicHorizons.ScholarChicken ranched as EntityChicken
   BiomesOPlenty.Rosester ranched as EntityChicken
   ThaumicHorizons.SelfShearingSheep ranched as EntitySheep
-  ThaumicHorizons.ScholarChicken ranched as EntityChicken
   ThaumicHorizons.GoldChicken ranched as EntityChicken
-  ThaumicHorizons.ChromaticSheep ranched as EntitySheep
 
-[Blacklisted bosses] (30)
+[Rancher: subclasses skipped (own right-click behaviour)] (3)
+  TwilightForest.Wild Deer
+  notenoughpets.Mooshroom_NEP
+  ThaumicHorizons.ChocolateCow
+
+[Blacklisted bosses] (31)
   DraconicEvolution.EnderDragon: safari-net auto-spawner
   Thaumcraft.CultistPortal: auto-spawner
   HardcoreEnderExpansion.EnderDemon: safari-net auto-spawner
@@ -192,6 +204,7 @@
   TwilightForest.Knight Phantom: auto-spawner
   GalacticraftCore.EvolvedSkeletonBoss: safari-net auto-spawner
   TConstruct.KingSlime: safari-net auto-spawner
+  dh.AbsoluteDeath: safari-net auto-spawner
   Thaumcraft.CultistLeader: auto-spawner
   Thaumcraft.EldritchWarden: auto-spawner
   HardcoreEnderExpansion.Dragon: safari-net auto-spawner

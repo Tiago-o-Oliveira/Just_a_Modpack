@@ -15,7 +15,7 @@ difficulty:3
 fancyGraphics:true
 ao:2
 clouds:true
-resourcePacks:["Modernity-f1-3.10.3.1.zip","ModernityAdjunct-f1-1.7.1.zip","Modernity-29x-6e92c3c.zip","Pretty Clear Water(1.6.1-1.8.9).zip","Subtle-TiC-Modifiers.zip"]
+resourcePacks:["Modernity-f1-3.10.3.1.zip","ModernityAdjunct-f1-1.7.1.zip","Modernity-29x-6e92c3c.zip","Pretty Clear Water(1.6.1-1.8.9).zip","Subtle-TiC-Modifiers.zip","Just-Fire.zip"]
 lastServer:
 lang:en_US
 chatVisibility:0
@@ -145,6 +145,8 @@ key_key.search_connected_inventories.desc:0
 key_key.pick_block.desc:0
 key_key.locate_item_flow.desc:0
 key_key.cycle_controller_animation.desc:0
+key_key.advancedmemorycard.switch:47
+key_key.advancedmemorycard.copy_options:34
 key_Special:0
 key_key.openCompendium:0
 key_key.chromatictooltips.next_page:0
@@ -154,8 +156,14 @@ key_key.next_item.desc:0
 key_key.previous_item.desc:0
 key_key.open_danknull.desc:0
 key_key.togglehud.desc:0
+key_dh.key.broom:46
 key_effortless.key.uiKey:0
+key_key.elitemobs.codex:23
 key_Open sound muffler screen:0
+key_key.ezminer.chainKey:41
+key_key.ezminer.modeSwitch:47
+key_key.ezminer.hudConfig:0
+key_key.ezminer.smartToolSwitch:19
 key_key.discordRing:0
 key_navigator.key.action:211
 key_openblocks.keybind.vario_switch:0
@@ -168,6 +176,8 @@ key_schematica.key.layerInc:0
 key_schematica.key.layerDec:0
 key_key.serverutilities.nbt:0
 key_key.serverutilities.trash:0
+key_key.tonigems.weapon_power:0
+key_key.tonigems.armor_power:0
 key_zume.zoom:56
 key_zume.zoom_in:13
 key_zume.zoom_out:12
@@ -182,6 +192,7 @@ key_key.dashboard.next_layout:0
 key_key.dashboard.reset:19
 key_key.dashboard.lock:38
 key_key.dashboard.attach:30
+key_key.dashboard.snap:31
 key_key.dashboard.avoid:47
 key_key.dashboard.avoid_direction:48
 key_key.dashboard.hide_menu:32
@@ -251,6 +262,7 @@ key_Toggle Scale RD With Size:184
 key_key.freecam.toggle:62
 key_key.freecam.resetTripods:0
 key_key.freecam.playerControl:0
+key_Achievements:38
 key_Open Galaxy Map:0
 key_Open Spaceship Inventory:0
 key_Toggle Sensor Goggles Mode:0
@@ -372,12 +384,16 @@ key_railcraft.keybind.loco.whistle:0
 key_key.carbon_config.key:82
 key_key.carbon_config.dep:79
 key_key.entityculling.toggle:-1
-key_nei.options.keys.gui.botania_corporea_request:46
 key_nei.options.keys.nee.count:29
 key_nei.options.keys.nee.ingredient:42
 key_nei.options.keys.nee.preview:29
 key_nei.options.keys.nee.nopreview:56
 key_nei.options.keys.gui.tinkers_belt:0
+key_nei.options.keys.gui.botania_corporea_request:46
+key_railcraft.keybind.aura.anchor:67
+key_railcraft.keybind.aura.tuning:25
+key_railcraft.keybind.aura.surveying:24
+key_railcraft.keybind.aura.signalling:23
 soundCategory_master:1.0
 soundCategory_music:0.09859155
 soundCategory_record:1.0

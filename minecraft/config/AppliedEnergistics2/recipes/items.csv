@@ -681,7 +681,6 @@ minecraft:spawn_egg:6, Spawn Werewolf
 minecraft:spawn_egg:7, Spawn Nether Fish
 minecraft:spawn_egg:23, Spawn Poisonous Libelle
 minecraft:spawn_egg:24, Spawn Vengeance Spirit
-minecraft:spawn_egg:254, Spawn Trumpet Skeleton
 minecraft:experience_bottle, Bottle o' Enchanting
 minecraft:fire_charge, Fire Charge
 minecraft:writable_book, Book and Quill
@@ -9718,6 +9717,52 @@ ExtraTiC:moltenVoidmetal, Molten Voidmetal
 ExtraTiC:blockFunStuff:0, Fairy Block
 ExtraTiC:blockFunStuff:1, Pokefennium Block
 ExtraTiC:blockFunStuff:2, RedAurum Block
+farmersdelight:straw_bale, Straw Bale
+farmersdelight:cutting_board, Cutting Board
+farmersdelight:cooking_pot, Cooking Pot
+farmersdelight:stove, Stove
+farmersdelight:skillet, Skillet
+farmersdelight:rich_soil, Rich Soil
+farmersdelight:rich_soil_farmland, Rich Soil Farmland
+farmersdelight:organic_compost, Organic Compost
+farmersdelight:brown_mushroom_colony, Brown Mushroom Colony
+farmersdelight:red_mushroom_colony, Red Mushroom Colony
+farmersdelight:wild_cabbages, Wild Cabbage
+farmersdelight:wild_tomatoes, Tomato Vines
+farmersdelight:wild_onions, Wild Onions
+farmersdelight:wild_carrots, Wild Carrots
+farmersdelight:wild_potatoes, Wild Potatoes
+farmersdelight:wild_beetroots, Sea Beet
+farmersdelight:apple_pie, Apple Pie
+farmersdelight:chocolate_pie, Chocolate Pie
+farmersdelight:sweet_berry_cheesecake, Sweet Berry Cheesecake
+farmersdelight:roast_chicken_block, Roast Chicken
+farmersdelight:stuffed_pumpkin_block, Stuffed Pumpkin
+farmersdelight:honey_glazed_ham_block, Honey Glazed Ham
+farmersdelight:shepherds_pie_block, Shepherd's Pie
+farmersdelight:basket, Basket
+farmersdelight:oak_pantry, Oak Pantry
+farmersdelight:spruce_pantry, Spruce Pantry
+farmersdelight:birch_pantry, Birch Pantry
+farmersdelight:jungle_pantry, Jungle Pantry
+farmersdelight:acacia_pantry, Acacia Pantry
+farmersdelight:dark_oak_pantry, Dark Oak Pantry
+farmersdelight:crimson_pantry, Crimson Pantry
+farmersdelight:warped_pantry, Warped Pantry
+farmersdelight:carrot_crate, Carrot Crate
+farmersdelight:potato_crate, Potato Crate
+farmersdelight:beetroot_crate, Beetroot Crate
+farmersdelight:cabbage_crate, Cabbage Crate
+farmersdelight:tomato_crate, Tomato Crate
+farmersdelight:onion_crate, Onion Crate
+farmersdelight:rice_bag, Bag of Rice
+farmersdelight:rice_bale, Rice Bale
+farmersdelight:safety_net, Safety Net
+farmersdelight:rope, Rope
+farmersdelight:tatami, Tatami Block
+farmersdelight:half_tatami_mat, Half Tatami Mat
+farmersdelight:canvas_rug, Canvas Rug
+farmersdelight:full_tatami_mat, Full Tatami Mat
 fether:nether_log:0, Nether Wood
 fether:nether_log:1, Infested Nether Wood
 fether:nether_log:2, Stripped Nether Wood
@@ -9761,6 +9806,22 @@ fether:nether_sapling:1, Legacy Nether Sapling
 fether:nether_sapling:2, Witchfire Cypress Sapling
 fether:nether_garden, Nether Garden
 fether:glow_flower, Glow Flower
+forestryextensions:basic_centrifuge, Centrifuge (Basic)
+forestryextensions:ornate_centrifuge, Centrifuge (Ornate)
+forestryextensions:speed_centrifuge, Centrifuge (Speed)
+forestryextensions:basic_squeezer, Squeezer (Basic)
+forestryextensions:ornate_squeezer, Squeezer (Ornate)
+forestryextensions:speed_squeezer, Squeezer (Speed)
+forestryextensions:basic_carpenter, Carpenter (Basic)
+forestryextensions:ornate_carpenter, Carpenter (Ornate)
+forestryextensions:speed_carpenter, Carpenter (Speed)
+forestryextensions:basic_still, Distiller (Basic)
+forestryextensions:ornate_still, Distiller (Ornate)
+forestryextensions:speed_still, Distiller (Speed)
+forestryextensions:basic_fermenter, Fermenter (Basic)
+forestryextensions:ornate_fermenter, Fermenter (Ornate)
+forestryextensions:speed_fermenter, Fermenter (Speed)
+forestryextensions:beekeeper_apiary, Beekeeper Apiary
 gadomancy:BlockStickyJar, Sticky Jar
 gadomancy:BlockArcaneDropper, Arcane Dropper
 gadomancy:BlockInfusionClaw, Infusion Claw
@@ -9777,6 +9838,9 @@ gadomancy:BlockAuraPylon:0, Aura Pylon
 gadomancy:BlockAuraPylon:1, Aura Pylon Peak
 gadomancy:BlockKnowledgeBook, Book of Knowledge
 gadomancy:BlockEssentiaCompressor, Essentia Condenser
+gaiablossom:log_taintwood, Tainted Log
+gaiablossom:icystone, Frozen Cobblestone
+gaiablossom:cobbedstone, Cobbedstone
 GalacticraftCore:tile.landingPad:0, Rocket Launch Pad
 GalacticraftCore:tile.landingPad:1, Buggy Fueling Pad
 GalacticraftCore:tile.landingPadFull, Rocket Launch Pad
@@ -10992,303 +11056,6 @@ omoshiroikamo:modular_fluid_input:2, Fluid Input Port Tier 3
 omoshiroikamo:modular_fluid_input:3, Fluid Input Port Tier 4
 omoshiroikamo:modular_fluid_input:4, Fluid Input Port Tier 5
 omoshiroikamo:modular_fluid_input:5, Fluid Input Port Tier 6
-omoshiroikamo:modular_fluid_output:0, Fluid Output Port Tier 1
-omoshiroikamo:modular_fluid_output:1, Fluid Output Port Tier 2
-omoshiroikamo:modular_fluid_output:2, Fluid Output Port Tier 3
-omoshiroikamo:modular_fluid_output:3, Fluid Output Port Tier 4
-omoshiroikamo:modular_fluid_output:4, Fluid Output Port Tier 5
-omoshiroikamo:modular_fluid_output:5, Fluid Output Port Tier 6
-omoshiroikamo:modular_energy_input:0, Energy Input Port Tier 1
-omoshiroikamo:modular_energy_input:1, Energy Input Port Tier 2
-omoshiroikamo:modular_energy_input:2, Energy Input Port Tier 3
-omoshiroikamo:modular_energy_input:3, Energy Input Port Tier 4
-omoshiroikamo:modular_energy_input:4, Energy Input Port Tier 5
-omoshiroikamo:modular_energy_input:5, Energy Input Port Tier 6
-omoshiroikamo:modular_energy_output:0, Energy Output Port Tier 1
-omoshiroikamo:modular_energy_output:1, Energy Output Port Tier 2
-omoshiroikamo:modular_energy_output:2, Energy Output Port Tier 3
-omoshiroikamo:modular_energy_output:3, Energy Output Port Tier 4
-omoshiroikamo:modular_energy_output:4, Energy Output Port Tier 5
-omoshiroikamo:modular_energy_output:5, Energy Output Port Tier 6
-omoshiroikamo:modular_item_output_me:0, ME Item Output Port
-omoshiroikamo:modular_fluid_output_me:0, ME Fluid Output Port
-omoshiroikamo:modular_mana_input:0, Mana Input Port Tier 1
-omoshiroikamo:modular_mana_input:1, Mana Input Port Tier 2
-omoshiroikamo:modular_mana_input:2, Mana Input Port Tier 3
-omoshiroikamo:modular_mana_input:3, Mana Input Port Tier 4
-omoshiroikamo:modular_mana_input:4, Mana Input Port Tier 5
-omoshiroikamo:modular_mana_input:5, Mana Input Port Tier 6
-omoshiroikamo:modular_mana_output:0, Mana Output Port Tier 1
-omoshiroikamo:modular_mana_output:1, Mana Output Port Tier 2
-omoshiroikamo:modular_mana_output:2, Mana Output Port Tier 3
-omoshiroikamo:modular_mana_output:3, Mana Output Port Tier 4
-omoshiroikamo:modular_mana_output:4, Mana Output Port Tier 5
-omoshiroikamo:modular_mana_output:5, Mana Output Port Tier 6
-omoshiroikamo:modular_gas_input:0, Gas Input Port Tier 1
-omoshiroikamo:modular_gas_input:1, Gas Input Port Tier 2
-omoshiroikamo:modular_gas_input:2, Gas Input Port Tier 3
-omoshiroikamo:modular_gas_input:3, Gas Input Port Tier 4
-omoshiroikamo:modular_gas_input:4, Gas Input Port Tier 5
-omoshiroikamo:modular_gas_input:5, Gas Input Port Tier 6
-omoshiroikamo:modular_gas_output:0, Gas Output Port Tier 1
-omoshiroikamo:modular_gas_output:1, Gas Output Port Tier 2
-omoshiroikamo:modular_gas_output:2, Gas Output Port Tier 3
-omoshiroikamo:modular_gas_output:3, Gas Output Port Tier 4
-omoshiroikamo:modular_gas_output:4, Gas Output Port Tier 5
-omoshiroikamo:modular_gas_output:5, Gas Output Port Tier 6
-omoshiroikamo:modular_vis_input:0, Vis Input Relay Tier 1
-omoshiroikamo:modular_vis_input:1, Vis Input Relay Tier 2
-omoshiroikamo:modular_vis_input:2, Vis Input Relay Tier 3
-omoshiroikamo:modular_vis_input:3, Vis Input Relay Tier 4
-omoshiroikamo:modular_vis_input:4, Vis Input Relay Tier 5
-omoshiroikamo:modular_vis_input:5, Vis Input Relay Tier 6
-omoshiroikamo:modular_vis_output:0, Vis Output Relay Tier 1
-omoshiroikamo:modular_vis_output:1, Vis Output Relay Tier 2
-omoshiroikamo:modular_vis_output:2, Vis Output Relay Tier 3
-omoshiroikamo:modular_vis_output:3, Vis Output Relay Tier 4
-omoshiroikamo:modular_vis_output:4, Vis Output Relay Tier 5
-omoshiroikamo:modular_vis_output:5, Vis Output Relay Tier 6
-omoshiroikamo:modular_essentia_input:0, Essentia Input Port Tier 1
-omoshiroikamo:modular_essentia_input:1, Essentia Input Port Tier 2
-omoshiroikamo:modular_essentia_input:2, Essentia Input Port Tier 3
-omoshiroikamo:modular_essentia_input:3, Essentia Input Port Tier 4
-omoshiroikamo:modular_essentia_input:4, Essentia Input Port Tier 5
-omoshiroikamo:modular_essentia_input:5, Essentia Input Port Tier 6
-omoshiroikamo:modular_essentia_output:0, Essentia Output Port Tier 1
-omoshiroikamo:modular_essentia_output:1, Essentia Output Port Tier 2
-omoshiroikamo:modular_essentia_output:2, Essentia Output Port Tier 3
-omoshiroikamo:modular_essentia_output:3, Essentia Output Port Tier 4
-omoshiroikamo:modular_essentia_output:4, Essentia Output Port Tier 5
-omoshiroikamo:modular_essentia_output:5, Essentia Output Port Tier 6
-omoshiroikamo:modular_essentia_input_me:0, ME Essentia Input Port
-omoshiroikamo:mica, Mica
-omoshiroikamo:hardened_stone, Hardened Stone
-omoshiroikamo:alabaster, Alabaster
-omoshiroikamo:basalt, Basalt
-omoshiroikamo:quantum_ore_extractor:0, Quantum Ore Extractor Tier 1
-omoshiroikamo:quantum_ore_extractor:1, Quantum Ore Extractor Tier 2
-omoshiroikamo:quantum_ore_extractor:2, Quantum Ore Extractor Tier 3
-omoshiroikamo:quantum_ore_extractor:3, Quantum Ore Extractor Tier 4
-omoshiroikamo:quantum_ore_extractor:4, Quantum Ore Extractor Tier 5
-omoshiroikamo:quantum_ore_extractor:5, Quantum Ore Extractor Tier 6
-omoshiroikamo:quantum_res_extractor:0, Quantum Resource Extractor Tier 1
-omoshiroikamo:quantum_res_extractor:1, Quantum Resource Extractor Tier 2
-omoshiroikamo:quantum_res_extractor:2, Quantum Resource Extractor Tier 3
-omoshiroikamo:quantum_res_extractor:3, Quantum Resource Extractor Tier 4
-omoshiroikamo:quantum_res_extractor:4, Quantum Resource Extractor Tier 5
-omoshiroikamo:quantum_res_extractor:5, Quantum Resource Extractor Tier 6
-omoshiroikamo:quantum_beacon:0, Quantum Beacon Tier 1
-omoshiroikamo:quantum_beacon:1, Quantum Beacon Tier 2
-omoshiroikamo:quantum_beacon:2, Quantum Beacon Tier 3
-omoshiroikamo:quantum_beacon:3, Quantum Beacon Tier 4
-omoshiroikamo:quantum_beacon:4, Quantum Beacon Tier 5
-omoshiroikamo:quantum_beacon:5, Quantum Beacon Tier 6
-omoshiroikamo:laser_core, Laser Core
-omoshiroikamo:colored_lens:0, Black Lens
-omoshiroikamo:colored_lens:1, Red Lens
-omoshiroikamo:colored_lens:2, Green Lens
-omoshiroikamo:colored_lens:3, Brown Lens
-omoshiroikamo:colored_lens:4, Blue Lens
-omoshiroikamo:colored_lens:5, Purple Lens
-omoshiroikamo:colored_lens:6, Cyan Lens
-omoshiroikamo:colored_lens:7, Light Gray Lens
-omoshiroikamo:colored_lens:8, Gray Lens
-omoshiroikamo:colored_lens:9, Pink Lens
-omoshiroikamo:colored_lens:10, Lime Lens
-omoshiroikamo:colored_lens:11, Yellow Lens
-omoshiroikamo:colored_lens:12, Light Blue Lens
-omoshiroikamo:colored_lens:13, Magenta Lens
-omoshiroikamo:colored_lens:14, Orange Lens
-omoshiroikamo:colored_lens:15, White Lens
-omoshiroikamo:lens:0, Clear Lens
-omoshiroikamo:lens:1, Crystal Lens
-omoshiroikamo:solar_cell:0, Luminite Solar Cell
-omoshiroikamo:solar_cell:1, Solaris Solar Cell
-omoshiroikamo:solar_cell:2, Abyssal Solar Cell
-omoshiroikamo:solar_cell:3, Aurora Solar Cell
-omoshiroikamo:solar_cell:4, Eclipse Solar Cell
-omoshiroikamo:solar_cell:5, Nebula Solar Cell
-omoshiroikamo:solar_array:0, Solar Array Tier 1
-omoshiroikamo:solar_array:1, Solar Array Tier 2
-omoshiroikamo:solar_array:2, Solar Array Tier 3
-omoshiroikamo:solar_array:3, Solar Array Tier 4
-omoshiroikamo:solar_array:4, Solar Array Tier 5
-omoshiroikamo:solar_array:5, Solar Array Tier 6
-omoshiroikamo:basalt_structure:0, Basalt Structure Frame Tier 1
-omoshiroikamo:basalt_structure:1, Basalt Structure Frame Tier 2
-omoshiroikamo:basalt_structure:2, Basalt Structure Frame Tier 3
-omoshiroikamo:basalt_structure:3, Basalt Structure Frame Tier 4
-omoshiroikamo:basalt_structure:4, Basalt Structure Frame Tier 5
-omoshiroikamo:basalt_structure:5, Basalt Structure Frame Tier 6
-omoshiroikamo:alabaster_structure:0, Alabaster Structure Frame Tier 1
-omoshiroikamo:alabaster_structure:1, Alabaster Structure Frame Tier 2
-omoshiroikamo:alabaster_structure:2, Alabaster Structure Frame Tier 3
-omoshiroikamo:alabaster_structure:3, Alabaster Structure Frame Tier 4
-omoshiroikamo:alabaster_structure:4, Alabaster Structure Frame Tier 5
-omoshiroikamo:alabaster_structure:5, Alabaster Structure Frame Tier 6
-omoshiroikamo:hardened_structure:0, Hardened Structure Frame Tier 1
-omoshiroikamo:hardened_structure:1, Hardened Structure Frame Tier 2
-omoshiroikamo:hardened_structure:2, Hardened Structure Frame Tier 3
-omoshiroikamo:hardened_structure:3, Hardened Structure Frame Tier 4
-omoshiroikamo:hardened_structure:4, Hardened Structure Frame Tier 5
-omoshiroikamo:hardened_structure:5, Hardened Structure Frame Tier 6
-omoshiroikamo:machine_base:0, Machine Base
-omoshiroikamo:machine_base:1, Machine Base
-omoshiroikamo:machine_base:2, Machine Base
-omoshiroikamo:modifier_piezo, Piezo Modifier
-omoshiroikamo:modifier_speed, Speed Modifier
-omoshiroikamo:modifier_accuracy, Accuracy Modifier
-omoshiroikamo:modifier_flight, Flight Modifier
-omoshiroikamo:modifier_night_vision, Night Vision Modifier
-omoshiroikamo:modifier_haste, Haste Modifier
-omoshiroikamo:modifier_strength, Strength Modifier
-omoshiroikamo:modifier_water_breathing, Water Breathing Modifier
-omoshiroikamo:modifier_regeneration, Regeneration Modifier
-omoshiroikamo:modifier_saturation, Saturation Modifier
-omoshiroikamo:modifier_resistance, Resistance Modifier
-omoshiroikamo:modifier_jump_boost, Jump Boost Modifier
-omoshiroikamo:modifier_fire_resistance, Fire Resistance Modifier
-omoshiroikamo:modifier_luck, Luck Modifier
-omoshiroikamo:modifier_null, Null Modifier
-omoshiroikamo:block_crystal:0, Block of Luminite
-omoshiroikamo:block_crystal:1, Block of Solaris
-omoshiroikamo:block_crystal:2, Block of Abyssal
-omoshiroikamo:block_crystal:3, Block of Aurora
-omoshiroikamo:block_crystal:4, Block of Eclipse
-omoshiroikamo:block_crystal:5, Block of Nebula
-omoshiroikamo:block_crystal:6, Block of Prismatic
-omoshiroikamo:block_crystal:7, Block of Celestial
-OpenBlocks:ladder, Jaded Ladder
-OpenBlocks:guide, Building Guide
-OpenBlocks:builder_guide, Enhanced Building Guide
-OpenBlocks:elevator:0, Elevator
-OpenBlocks:elevator:1, Elevator
-OpenBlocks:elevator:2, Elevator
-OpenBlocks:elevator:3, Elevator
-OpenBlocks:elevator:4, Elevator
-OpenBlocks:elevator:5, Elevator
-OpenBlocks:elevator:6, Elevator
-OpenBlocks:elevator:7, Elevator
-OpenBlocks:elevator:8, Elevator
-OpenBlocks:elevator:9, Elevator
-OpenBlocks:elevator:10, Elevator
-OpenBlocks:elevator:11, Elevator
-OpenBlocks:elevator:12, Elevator
-OpenBlocks:elevator:13, Elevator
-OpenBlocks:elevator:14, Elevator
-OpenBlocks:elevator:15, Elevator
-OpenBlocks:elevator_rotating:0, Rotating Elevator
-OpenBlocks:elevator_rotating:1, Rotating Elevator
-OpenBlocks:elevator_rotating:2, Rotating Elevator
-OpenBlocks:elevator_rotating:3, Rotating Elevator
-OpenBlocks:elevator_rotating:4, Rotating Elevator
-OpenBlocks:elevator_rotating:5, Rotating Elevator
-OpenBlocks:elevator_rotating:6, Rotating Elevator
-OpenBlocks:elevator_rotating:7, Rotating Elevator
-OpenBlocks:elevator_rotating:8, Rotating Elevator
-OpenBlocks:elevator_rotating:9, Rotating Elevator
-OpenBlocks:elevator_rotating:10, Rotating Elevator
-OpenBlocks:elevator_rotating:11, Rotating Elevator
-OpenBlocks:elevator_rotating:12, Rotating Elevator
-OpenBlocks:elevator_rotating:13, Rotating Elevator
-OpenBlocks:elevator_rotating:14, Rotating Elevator
-OpenBlocks:elevator_rotating:15, Rotating Elevator
-OpenBlocks:heal, Healer
-OpenBlocks:target, Target
-OpenBlocks:grave, Grave
-OpenBlocks:flag, Flag
-OpenBlocks:tank, Tank
-OpenBlocks:trophy, Trophy
-OpenBlocks:beartrap, Bear Trap
-OpenBlocks:sprinkler, Sprinkler
-OpenBlocks:cannon, Item Cannon
-OpenBlocks:vacuumhopper, Vacuum Hopper
-OpenBlocks:sponge, Sponge
-OpenBlocks:bigbutton, Big Button
-OpenBlocks:imaginary:0, Magic Pencil
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:imaginary:1, Magic Crayon
-OpenBlocks:fan, Fan
-OpenBlocks:xpbottler, XP Bottler
-OpenBlocks:village_highlighter, Village Highlighter
-OpenBlocks:path, Path
-OpenBlocks:autoanvil, Auto Anvil
-OpenBlocks:autoenchantmenttable, Auto Enchantment Table
-OpenBlocks:xpdrain, XP Drain
-OpenBlocks:blockbreaker, Block Breaker
-OpenBlocks:blockPlacer, Block Placer
-OpenBlocks:itemDropper, Item Dropper
-OpenBlocks:ropeladder, Rope Ladder
-OpenBlocks:donationStation, Donation Station
-OpenBlocks:paintmixer, Paint Mixer
-OpenBlocks:canvas, Canvas
-OpenBlocks:paintcan, Paint Can
-OpenBlocks:canvasglass, Glass Canvas
-OpenBlocks:projector, Height Map Projector
-OpenBlocks:drawingtable, Drawing Table
-OpenBlocks:sky:0, Sky Block
-OpenBlocks:sky:1, Sky Block
-OpenBlocks:xpshower, XP Shower
-OpenBlocks:goldenegg, Golden Egg
-OpenBlocks:scaffolding, Scaffolding
-personalspace:personalPortal, Personal Dimension Portal
-personalspace:personalPortal_migration2, Legacy Personal Dimension Portal (UW Migration)
-personalspace:personalPortal_migration3, Legacy Personal Dimension Portal (UW Migration)
-personalspace:personalPortal_migration4, Legacy Personal Dimension Portal (UW Migration)
-RArm:BlockIngotStorage:0, Block of Gelid Enderium
-RArm:BlockIngotStorage:1, Gelid Gem Block
-RArm:BlockRandomThings:0, Lapis Quisque
-RArm:BlockInvisible.Redstone, tile.RArm.invisible.name
-RArm:BlockInvisible.Light, tile.RArm.invisible.name
-RIO:tile.remote_interface, Remote Interface
-RIO:tile.remote_inventory, Remote Inventory
-RIO:tile.machine:0, Water Reservoir
-RIO:tile.machine:1, Lava Heater
-RIO:skylight, Skylight
-RIO:intelligentWorkbench, Intelligent Workbench
-runicdungeons:tile.runicBrick:0, Dungeon Bricks (Unbreakable)
-runicdungeons:tile.runicBrick:1, Mossy Dungeon Bricks (Unbreakable)
-runicdungeons:tile.runicBrick:2, Cracked Dungeon Bricks (Unbreakable)
-runicdungeons:tile.runicBrick:3, Runic Dungeon Bricks (Unbreakable)
-runicdungeons:tile.runicBrick:4, Mossy Runic Dungeon Bricks (Unbreakable)
-runicdungeons:tile.runicBrick:5, Cracked Runic Dungeon Bricks (Unbreakable)
-runicdungeons:tile.demonicBrick:0, Demonic Bricks (Unbreakable)
-runicdungeons:tile.demonicBrick:1, Runic Demonic Bricks (Unbreakable)
-runicdungeons:tile.survivalRunicBrick:0, Dungeon Bricks
-runicdungeons:tile.survivalRunicBrick:1, Mossy Dungeon Bricks
-runicdungeons:tile.survivalRunicBrick:2, Cracked Dungeon Bricks
-runicdungeons:tile.survivalRunicBrick:3, Runic Dungeon Bricks
-runicdungeons:tile.survivalRunicBrick:4, Mossy Runic Dungeon Bricks
-runicdungeons:tile.survivalRunicBrick:5, Cracked Runic Dungeon Bricks
-runicdungeons:tile.survivalDemonicBrick:0, Demonic Bricks
-runicdungeons:tile.survivalDemonicBrick:1, Runic Demonic Bricks
-runicdungeons:tile.obsidianRunicBrick:0, Dungeon Bricks (Obsidian Infused)
-runicdungeons:tile.obsidianRunicBrick:1, Mossy Dungeon Bricks (Obsidian Infused)
-runicdungeons:tile.obsidianRunicBrick:2, Cracked Dungeon Bricks (Obsidian Infused)
-runicdungeons:tile.obsidianRunicBrick:3, Runic Dungeon Bricks (Obsidian Infused)
-runicdungeons:tile.obsidianRunicBrick:4, Mossy Runic Dungeon Bricks (Obsidian Infused)
-runicdungeons:tile.obsidianRunicBrick:5, Cracked Runic Dungeon Bricks (Obsidian Infused)
-runicdungeons:tile.witherRunicBrick:0, Dungeon Bricks (WitherBoss-Proof)
-runicdungeons:tile.witherRunicBrick:1, Mossy Dungeon Bricks (WitherBoss-Proof)
-runicdungeons:tile.witherRunicBrick:2, Cracked Dungeon Bricks (WitherBoss-Proof)
-runicdungeons:tile.witherRunicBrick:3, Runic Dungeon Bricks (WitherBoss-Proof)
-runicdungeons:tile.witherRunicBrick:4, Mossy Runic Dungeon Bricks (WitherBoss-Proof)
-runicdungeons:tile.witherRunicBrick:5, Cracked Runic Dungeon Bricks (WitherBoss-Proof)
-runicdungeons:tile.runicLamp, Runic Lamp (Unbreakable)
 NotEnoughItems:neiFluidDisplay:1, Water
 NotEnoughItems:neiFluidDisplay:2, Lava
 NotEnoughItems:neiFluidDisplay:3, Flux Goo
@@ -15490,6 +15257,16 @@ appliedenergistics2:item.ItemFacade:0, Cable Facade - Compressed Salt Block
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Fairy Block
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Pokefennium Block
 appliedenergistics2:item.ItemFacade:0, Cable Facade - RedAurum Block
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Straw Bale
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Carrot Crate
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Potato Crate
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Beetroot Crate
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Cabbage Crate
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Tomato Crate
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Onion Crate
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Bag of Rice
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Rice Bale
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Tatami Block
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Nether Wood
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Infested Nether Wood
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Stripped Nether Wood
@@ -15504,6 +15281,8 @@ appliedenergistics2:item.ItemFacade:0, Cable Facade - Stripped Witchfire Cypress
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Nether Wood Planks
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Legacy Nether Wood Planks
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Witchfire Cypress Planks
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Frozen Cobblestone
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Cobbedstone
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Tin Decoration Block
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Tin Decoration Block
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Copper Ore
@@ -15964,6 +15743,7 @@ appliedenergistics2:item.ItemFacade:0, Cable Facade - Planar Gateway
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Aeon Steel Block
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Queen's Gold Block
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Dogbearium Block
+appliedenergistics2:item.ItemFacade:0, Cable Facade - Gem Altar
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Heavenly Block
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Compressed Cobblestone
 appliedenergistics2:item.ItemFacade:0, Cable Facade - Double Compressed Cobblestone
@@ -16842,6 +16622,7 @@ appliedenergistics2:item.ItemMultiPart:533, ME Dense Covered Cable - Green
 appliedenergistics2:item.ItemMultiPart:534, ME Dense Covered Cable - Red
 appliedenergistics2:item.ItemMultiPart:535, ME Dense Covered Cable - Black
 appliedenergistics2:item.ItemMultiPart:690, Creative Energy Anchor
+advanced_memory_card:advanced_memory_card, Advanced Memory Card
 Thaumcraft:WandCasting:0, Iron Capped Wooden Wand
 Thaumcraft:WandCasting:9, Gold Banded Greatwood Wand
 Thaumcraft:WandCasting:54, Thaumium Bossed Silverwood Wand
@@ -22113,7 +21894,14 @@ DraconicEvolution:chaosFragment:2, Large Chaos Fragment
 DraconicEvolution:magnet:0, Item Dislocator
 DraconicEvolution:magnet:1, Awakened Item Dislocator
 DraconicEvolution:dezilsMarshmallow, Dezil's Marshmallow
+easy_tweaker:recipe_manager, Recipe Manager
 effortless:item.building_gadget, Building Gadget
+elitemobs:guide_book, Elite Mobs Guide
+elitemobs:rough_dust, Rough Dust
+elitemobs:elite_dust, Elite Dust
+elitemobs:champion_dust, Champion Dust
+elitemobs:berserker_dust, Berserker Dust
+elitemobs:lucifer_dust, Lucifer Dust
 RedstoneArsenal:armor.helmetFlux, Flux-Infused Helm
 RedstoneArsenal:armor.plateFlux, Flux-Infused Chestplate
 RedstoneArsenal:armor.legsFlux, Flux-Infused Leggings
@@ -22329,6 +22117,7 @@ evilcraft:rejuvenatedFlesh, Rejuvenated Flesh
 evilcraft:primedPendant, Primed Pendant
 evilcraft:goldenString, Golden String
 evilcraft:biomeExtract:0, Biome Extract Bottle
+evilcraft:biomeExtract:1, Biome Extract
 evilcraft:biomeExtract:1, Biome Extract
 evilcraft:biomeExtract:1, Biome Extract
 evilcraft:biomeExtract:1, Biome Extract
@@ -25818,6 +25607,108 @@ ExtraTiC:extra.bucket:1, Molten Fairy Bucket
 ExtraTiC:extra.bucket:6, Molten Desh Bucket
 ExtraTiC:extra.bucket:12, Molten Adamantine Bucket
 ExtraTiC:extra.bucket:11, Molten Brass Bucket
+farmersdelight:rice, Rice
+farmersdelight:rice_panicle, Rice Panicle
+farmersdelight:straw, Straw
+farmersdelight:canvas, Canvas
+farmersdelight:tree_bark, Tree Bark
+farmersdelight:flint_knife, Flint Knife
+farmersdelight:iron_knife, Iron Knife
+farmersdelight:golden_knife, Golden Knife
+farmersdelight:diamond_knife, Diamond Knife
+farmersdelight:cabbage, Cabbage
+farmersdelight:tomato, Tomato
+farmersdelight:onion, Onion
+farmersdelight:fried_egg, Fried Egg
+farmersdelight:apple_cider, Apple Cider
+farmersdelight:tomato_sauce, Tomato Sauce
+farmersdelight:wheat_dough, Wheat Dough
+farmersdelight:raw_pasta, Raw Pasta
+farmersdelight:pumpkin_slice, Pumpkin Slice
+farmersdelight:cabbage_leaf, Cabbage Leaf
+farmersdelight:minced_beef, Minced Beef
+farmersdelight:beef_patty, Beef Patty
+farmersdelight:chicken_cuts, Raw Chicken Cuts
+farmersdelight:cooked_chicken_cuts, Cooked Chicken Cuts
+farmersdelight:bacon, Raw Bacon
+farmersdelight:cooked_bacon, Cooked Bacon
+farmersdelight:cod_slice, Raw Cod Slice
+farmersdelight:cooked_cod_slice, Cooked Cod Slice
+farmersdelight:salmon_slice, Raw Salmon Slice
+farmersdelight:cooked_salmon_slice, Cooked Salmon Slice
+farmersdelight:mutton_chops, Raw Mutton Chops
+farmersdelight:cooked_mutton_chops, Cooked Mutton Chops
+farmersdelight:ham, Ham
+farmersdelight:smoked_ham, Smoked Ham
+farmersdelight:pie_crust, Pie Crust
+farmersdelight:cake_slice, Slice of Cake
+farmersdelight:apple_pie_slice, Slice of Apple Pie
+farmersdelight:chocolate_pie_slice, Slice of Chocolate Pie
+farmersdelight:melon_popsicle, Melon Popsicle
+farmersdelight:fruit_salad, Fruit Salad
+farmersdelight:mixed_salad, Mixed Salad
+farmersdelight:barbecue_stick, Barbecue on a Stick
+farmersdelight:egg_sandwich, Egg Sandwich
+farmersdelight:chicken_sandwich, Chicken Sandwich
+farmersdelight:hamburger, Hamburger
+farmersdelight:bacon_sandwich, Bacon Sandwich
+farmersdelight:mutton_wrap, Mutton Wrap
+farmersdelight:dumplings, Dumplings
+farmersdelight:stuffed_potato, Stuffed Potato
+farmersdelight:cabbage_rolls, Cabbage Rolls
+farmersdelight:cooked_rice, Cooked Rice
+farmersdelight:beef_stew, Beef Stew
+farmersdelight:chicken_soup, Chicken Soup
+farmersdelight:vegetable_soup, Vegetable Soup
+farmersdelight:fish_stew, Fish Stew
+farmersdelight:fried_rice, Fried Rice
+farmersdelight:pumpkin_soup, Pumpkin Soup
+farmersdelight:baked_cod_stew, Baked Cod Stew
+farmersdelight:noodle_soup, Noodle Soup
+farmersdelight:bacon_and_eggs, Bacon and Eggs
+farmersdelight:pasta_with_meatballs, Pasta with Meatballs
+farmersdelight:pasta_with_mutton_chop, Pasta with Mutton Chop
+farmersdelight:roasted_mutton_chops, Roasted Mutton Chops
+farmersdelight:vegetable_noodles, Vegetable Noodles
+farmersdelight:steak_and_potatoes, Steak and Potatoes
+farmersdelight:ratatouille, Ratatouille
+farmersdelight:squid_ink_pasta, Squid Ink Pasta
+farmersdelight:grilled_salmon, Grilled Salmon
+farmersdelight:roast_chicken, Plate of Roast Chicken
+farmersdelight:stuffed_pumpkin, Bowl of Stuffed Pumpkin
+farmersdelight:shepherds_pie, Plate of Shepherd's Pie
+farmersdelight:dog_food, Dog Food
+farmersdelight:milk_bottle, Milk Bottle
+farmersdelight:hot_cocoa, Hot Cocoa
+farmersdelight:melon_juice, Melon Juice
+farmersdelight:sweet_berry_cheesecake_slice, Slice of Sweet Berry Cheesecake
+farmersdelight:sweet_berry_cookie, Sweet Berry Cookie
+farmersdelight:honey_cookie, Honey Cookie
+farmersdelight:nether_salad, Nether Salad
+farmersdelight:honey_glazed_ham, Plate of Honey Glazed Ham
+farmersdelight:netherite_knife, Netherite Knife
+farmersdelight:cabbage_seeds, Cabbage Seeds
+farmersdelight:tomato_seeds, Tomato Seeds
+farmersdelight:wild_rice, Wild Rice
+farmersdelight:rotten_tomato, Rotten Tomato
+farmersdelight:horse_feed, Horse Feed
+farmersdelight:canvas_sign, Canvas Sign
+farmersdelight:white_canvas_sign, White Canvas Sign
+farmersdelight:orange_canvas_sign, Orange Canvas Sign
+farmersdelight:magenta_canvas_sign, Magenta Canvas Sign
+farmersdelight:light_blue_canvas_sign, Light Blue Canvas Sign
+farmersdelight:yellow_canvas_sign, Yellow Canvas Sign
+farmersdelight:lime_canvas_sign, Lime Canvas Sign
+farmersdelight:pink_canvas_sign, Pink Canvas Sign
+farmersdelight:gray_canvas_sign, Gray Canvas Sign
+farmersdelight:light_gray_canvas_sign, Light Gray Canvas Sign
+farmersdelight:cyan_canvas_sign, Cyan Canvas Sign
+farmersdelight:purple_canvas_sign, Purple Canvas Sign
+farmersdelight:blue_canvas_sign, Blue Canvas Sign
+farmersdelight:brown_canvas_sign, Brown Canvas Sign
+farmersdelight:green_canvas_sign, Green Canvas Sign
+farmersdelight:red_canvas_sign, Red Canvas Sign
+farmersdelight:black_canvas_sign, Black Canvas Sign
 fether:quartz_ingot, Quartz Ingot
 fether:quartz_helmet, Quartz Helmet
 fether:quartz_chestplate, Quartz Chestplate
@@ -26423,33 +26314,33 @@ DefenseTech:poisonPowder, Poison Powder
 DefenseTech:antidote, Antidote
 DefenseTech:signalDisrupter, Signal Disrupter
 DefenseTech:tracker, Tracker
-DefenseTech:missile:7, Attractive Missile
-DefenseTech:missile:2, Incendiary Missile
-DefenseTech:missile:22, Red Matter Missile
-DefenseTech:missile:27, Nuclear Cluster Missile
-DefenseTech:missile:25, Anti-Ballistic Missile
-DefenseTech:missile:10, Sonic Missile
-DefenseTech:missile:21, Antimatter Missile
-DefenseTech:missile:18, Endothermic Missile
-DefenseTech:missile:26, Cluster Missile
-DefenseTech:missile:3, Debilitation Missile
-DefenseTech:missile:23, Missile Module
-DefenseTech:missile:17, Exothermic Missile
-DefenseTech:missile:11, Breaching Missile
-DefenseTech:missile:16, EMP Missile
-DefenseTech:missile:4, Chemical Missile
 DefenseTech:missile:5, Anvil Missile
-DefenseTech:missile:6, Repulsive Missile
-DefenseTech:missile:8, Fragmentation Missile
-DefenseTech:missile:15, Nuclear Missile
-DefenseTech:missile:13, Thermobaric Missile
-DefenseTech:missile:20, Hypersonic Missile
 DefenseTech:missile:24, Homing Missile
-DefenseTech:missile:9, Contagious Missile
-DefenseTech:missile:19, Anti-Gravitational Missile
-DefenseTech:missile:0, Conventional Missile
+DefenseTech:missile:25, Anti-Ballistic Missile
+DefenseTech:missile:15, Nuclear Missile
+DefenseTech:missile:10, Sonic Missile
+DefenseTech:missile:20, Hypersonic Missile
+DefenseTech:missile:4, Chemical Missile
+DefenseTech:missile:16, EMP Missile
+DefenseTech:missile:22, Red Matter Missile
 DefenseTech:missile:1, Shrapnel Missile
+DefenseTech:missile:26, Cluster Missile
+DefenseTech:missile:13, Thermobaric Missile
+DefenseTech:missile:9, Contagious Missile
+DefenseTech:missile:3, Debilitation Missile
+DefenseTech:missile:27, Nuclear Cluster Missile
+DefenseTech:missile:0, Conventional Missile
+DefenseTech:missile:6, Repulsive Missile
+DefenseTech:missile:19, Anti-Gravitational Missile
+DefenseTech:missile:17, Exothermic Missile
+DefenseTech:missile:21, Antimatter Missile
+DefenseTech:missile:23, Missile Module
+DefenseTech:missile:8, Fragmentation Missile
+DefenseTech:missile:2, Incendiary Missile
 DefenseTech:missile:12, Rejuvenation Missile
+DefenseTech:missile:18, Endothermic Missile
+DefenseTech:missile:11, Breaching Missile
+DefenseTech:missile:7, Attractive Missile
 DefenseTech:defuser, Defuser
 DefenseTech:radarGun, Radar Gun
 DefenseTech:remoteDetonator, Remote Detonator
@@ -26830,6 +26721,75 @@ omoshiroikamo:living_matter:2, §dExtraterrestrial Matter
 omoshiroikamo:polymer_clay:0, Polymer Clay
 omoshiroikamo:soot_covered_plate:0, Soot-covered Plate
 omoshiroikamo:soot_covered_redstone:0, Soot-covered Redstone
+omoshiroikamo:modular_fluid_output:0, Fluid Output Port Tier 1
+omoshiroikamo:modular_fluid_output:1, Fluid Output Port Tier 2
+omoshiroikamo:modular_fluid_output:2, Fluid Output Port Tier 3
+omoshiroikamo:modular_fluid_output:3, Fluid Output Port Tier 4
+omoshiroikamo:modular_fluid_output:4, Fluid Output Port Tier 5
+omoshiroikamo:modular_fluid_output:5, Fluid Output Port Tier 6
+omoshiroikamo:modular_energy_input:0, Energy Input Port Tier 1
+omoshiroikamo:modular_energy_input:1, Energy Input Port Tier 2
+omoshiroikamo:modular_energy_input:2, Energy Input Port Tier 3
+omoshiroikamo:modular_energy_input:3, Energy Input Port Tier 4
+omoshiroikamo:modular_energy_input:4, Energy Input Port Tier 5
+omoshiroikamo:modular_energy_input:5, Energy Input Port Tier 6
+omoshiroikamo:modular_energy_output:0, Energy Output Port Tier 1
+omoshiroikamo:modular_energy_output:1, Energy Output Port Tier 2
+omoshiroikamo:modular_energy_output:2, Energy Output Port Tier 3
+omoshiroikamo:modular_energy_output:3, Energy Output Port Tier 4
+omoshiroikamo:modular_energy_output:4, Energy Output Port Tier 5
+omoshiroikamo:modular_energy_output:5, Energy Output Port Tier 6
+omoshiroikamo:modular_item_output_me:0, ME Item Output Port
+omoshiroikamo:modular_fluid_output_me:0, ME Fluid Output Port
+omoshiroikamo:modular_mana_input:0, Mana Input Port Tier 1
+omoshiroikamo:modular_mana_input:1, Mana Input Port Tier 2
+omoshiroikamo:modular_mana_input:2, Mana Input Port Tier 3
+omoshiroikamo:modular_mana_input:3, Mana Input Port Tier 4
+omoshiroikamo:modular_mana_input:4, Mana Input Port Tier 5
+omoshiroikamo:modular_mana_input:5, Mana Input Port Tier 6
+omoshiroikamo:modular_mana_output:0, Mana Output Port Tier 1
+omoshiroikamo:modular_mana_output:1, Mana Output Port Tier 2
+omoshiroikamo:modular_mana_output:2, Mana Output Port Tier 3
+omoshiroikamo:modular_mana_output:3, Mana Output Port Tier 4
+omoshiroikamo:modular_mana_output:4, Mana Output Port Tier 5
+omoshiroikamo:modular_mana_output:5, Mana Output Port Tier 6
+omoshiroikamo:modular_gas_input:0, Gas Input Port Tier 1
+omoshiroikamo:modular_gas_input:1, Gas Input Port Tier 2
+omoshiroikamo:modular_gas_input:2, Gas Input Port Tier 3
+omoshiroikamo:modular_gas_input:3, Gas Input Port Tier 4
+omoshiroikamo:modular_gas_input:4, Gas Input Port Tier 5
+omoshiroikamo:modular_gas_input:5, Gas Input Port Tier 6
+omoshiroikamo:modular_gas_output:0, Gas Output Port Tier 1
+omoshiroikamo:modular_gas_output:1, Gas Output Port Tier 2
+omoshiroikamo:modular_gas_output:2, Gas Output Port Tier 3
+omoshiroikamo:modular_gas_output:3, Gas Output Port Tier 4
+omoshiroikamo:modular_gas_output:4, Gas Output Port Tier 5
+omoshiroikamo:modular_gas_output:5, Gas Output Port Tier 6
+omoshiroikamo:modular_vis_input:0, Vis Input Relay Tier 1
+omoshiroikamo:modular_vis_input:1, Vis Input Relay Tier 2
+omoshiroikamo:modular_vis_input:2, Vis Input Relay Tier 3
+omoshiroikamo:modular_vis_input:3, Vis Input Relay Tier 4
+omoshiroikamo:modular_vis_input:4, Vis Input Relay Tier 5
+omoshiroikamo:modular_vis_input:5, Vis Input Relay Tier 6
+omoshiroikamo:modular_vis_output:0, Vis Output Relay Tier 1
+omoshiroikamo:modular_vis_output:1, Vis Output Relay Tier 2
+omoshiroikamo:modular_vis_output:2, Vis Output Relay Tier 3
+omoshiroikamo:modular_vis_output:3, Vis Output Relay Tier 4
+omoshiroikamo:modular_vis_output:4, Vis Output Relay Tier 5
+omoshiroikamo:modular_vis_output:5, Vis Output Relay Tier 6
+omoshiroikamo:modular_essentia_input:0, Essentia Input Port Tier 1
+omoshiroikamo:modular_essentia_input:1, Essentia Input Port Tier 2
+omoshiroikamo:modular_essentia_input:2, Essentia Input Port Tier 3
+omoshiroikamo:modular_essentia_input:3, Essentia Input Port Tier 4
+omoshiroikamo:modular_essentia_input:4, Essentia Input Port Tier 5
+omoshiroikamo:modular_essentia_input:5, Essentia Input Port Tier 6
+omoshiroikamo:modular_essentia_output:0, Essentia Output Port Tier 1
+omoshiroikamo:modular_essentia_output:1, Essentia Output Port Tier 2
+omoshiroikamo:modular_essentia_output:2, Essentia Output Port Tier 3
+omoshiroikamo:modular_essentia_output:3, Essentia Output Port Tier 4
+omoshiroikamo:modular_essentia_output:4, Essentia Output Port Tier 5
+omoshiroikamo:modular_essentia_output:5, Essentia Output Port Tier 6
+omoshiroikamo:modular_essentia_input_me:0, ME Essentia Input Port
 omoshiroikamo:machineBlueprint:0, Blank Blueprint
 omoshiroikamo:ingot:0, Neutronium Ingot
 omoshiroikamo:ingot:3, Lithium Ingot
@@ -27089,6 +27049,103 @@ omoshiroikamo:dust:1290, Vulcanium Dust
 omoshiroikamo:dust:1300, Chlonox Dust
 omoshiroikamo:dust:1310, Leviathan Dust
 omoshiroikamo:dust:1500, Perfect Dust
+omoshiroikamo:mica, Mica
+omoshiroikamo:hardened_stone, Hardened Stone
+omoshiroikamo:alabaster, Alabaster
+omoshiroikamo:basalt, Basalt
+omoshiroikamo:quantum_ore_extractor:0, Quantum Ore Extractor Tier 1
+omoshiroikamo:quantum_ore_extractor:1, Quantum Ore Extractor Tier 2
+omoshiroikamo:quantum_ore_extractor:2, Quantum Ore Extractor Tier 3
+omoshiroikamo:quantum_ore_extractor:3, Quantum Ore Extractor Tier 4
+omoshiroikamo:quantum_ore_extractor:4, Quantum Ore Extractor Tier 5
+omoshiroikamo:quantum_ore_extractor:5, Quantum Ore Extractor Tier 6
+omoshiroikamo:quantum_res_extractor:0, Quantum Resource Extractor Tier 1
+omoshiroikamo:quantum_res_extractor:1, Quantum Resource Extractor Tier 2
+omoshiroikamo:quantum_res_extractor:2, Quantum Resource Extractor Tier 3
+omoshiroikamo:quantum_res_extractor:3, Quantum Resource Extractor Tier 4
+omoshiroikamo:quantum_res_extractor:4, Quantum Resource Extractor Tier 5
+omoshiroikamo:quantum_res_extractor:5, Quantum Resource Extractor Tier 6
+omoshiroikamo:quantum_beacon:0, Quantum Beacon Tier 1
+omoshiroikamo:quantum_beacon:1, Quantum Beacon Tier 2
+omoshiroikamo:quantum_beacon:2, Quantum Beacon Tier 3
+omoshiroikamo:quantum_beacon:3, Quantum Beacon Tier 4
+omoshiroikamo:quantum_beacon:4, Quantum Beacon Tier 5
+omoshiroikamo:quantum_beacon:5, Quantum Beacon Tier 6
+omoshiroikamo:laser_core, Laser Core
+omoshiroikamo:colored_lens:0, Black Lens
+omoshiroikamo:colored_lens:1, Red Lens
+omoshiroikamo:colored_lens:2, Green Lens
+omoshiroikamo:colored_lens:3, Brown Lens
+omoshiroikamo:colored_lens:4, Blue Lens
+omoshiroikamo:colored_lens:5, Purple Lens
+omoshiroikamo:colored_lens:6, Cyan Lens
+omoshiroikamo:colored_lens:7, Light Gray Lens
+omoshiroikamo:colored_lens:8, Gray Lens
+omoshiroikamo:colored_lens:9, Pink Lens
+omoshiroikamo:colored_lens:10, Lime Lens
+omoshiroikamo:colored_lens:11, Yellow Lens
+omoshiroikamo:colored_lens:12, Light Blue Lens
+omoshiroikamo:colored_lens:13, Magenta Lens
+omoshiroikamo:colored_lens:14, Orange Lens
+omoshiroikamo:colored_lens:15, White Lens
+omoshiroikamo:lens:0, Clear Lens
+omoshiroikamo:lens:1, Crystal Lens
+omoshiroikamo:solar_cell:0, Luminite Solar Cell
+omoshiroikamo:solar_cell:1, Solaris Solar Cell
+omoshiroikamo:solar_cell:2, Abyssal Solar Cell
+omoshiroikamo:solar_cell:3, Aurora Solar Cell
+omoshiroikamo:solar_cell:4, Eclipse Solar Cell
+omoshiroikamo:solar_cell:5, Nebula Solar Cell
+omoshiroikamo:solar_array:0, Solar Array Tier 1
+omoshiroikamo:solar_array:1, Solar Array Tier 2
+omoshiroikamo:solar_array:2, Solar Array Tier 3
+omoshiroikamo:solar_array:3, Solar Array Tier 4
+omoshiroikamo:solar_array:4, Solar Array Tier 5
+omoshiroikamo:solar_array:5, Solar Array Tier 6
+omoshiroikamo:basalt_structure:0, Basalt Structure Frame Tier 1
+omoshiroikamo:basalt_structure:1, Basalt Structure Frame Tier 2
+omoshiroikamo:basalt_structure:2, Basalt Structure Frame Tier 3
+omoshiroikamo:basalt_structure:3, Basalt Structure Frame Tier 4
+omoshiroikamo:basalt_structure:4, Basalt Structure Frame Tier 5
+omoshiroikamo:basalt_structure:5, Basalt Structure Frame Tier 6
+omoshiroikamo:alabaster_structure:0, Alabaster Structure Frame Tier 1
+omoshiroikamo:alabaster_structure:1, Alabaster Structure Frame Tier 2
+omoshiroikamo:alabaster_structure:2, Alabaster Structure Frame Tier 3
+omoshiroikamo:alabaster_structure:3, Alabaster Structure Frame Tier 4
+omoshiroikamo:alabaster_structure:4, Alabaster Structure Frame Tier 5
+omoshiroikamo:alabaster_structure:5, Alabaster Structure Frame Tier 6
+omoshiroikamo:hardened_structure:0, Hardened Structure Frame Tier 1
+omoshiroikamo:hardened_structure:1, Hardened Structure Frame Tier 2
+omoshiroikamo:hardened_structure:2, Hardened Structure Frame Tier 3
+omoshiroikamo:hardened_structure:3, Hardened Structure Frame Tier 4
+omoshiroikamo:hardened_structure:4, Hardened Structure Frame Tier 5
+omoshiroikamo:hardened_structure:5, Hardened Structure Frame Tier 6
+omoshiroikamo:machine_base:0, Machine Base
+omoshiroikamo:machine_base:1, Machine Base
+omoshiroikamo:machine_base:2, Machine Base
+omoshiroikamo:modifier_piezo, Piezo Modifier
+omoshiroikamo:modifier_speed, Speed Modifier
+omoshiroikamo:modifier_accuracy, Accuracy Modifier
+omoshiroikamo:modifier_flight, Flight Modifier
+omoshiroikamo:modifier_night_vision, Night Vision Modifier
+omoshiroikamo:modifier_haste, Haste Modifier
+omoshiroikamo:modifier_strength, Strength Modifier
+omoshiroikamo:modifier_water_breathing, Water Breathing Modifier
+omoshiroikamo:modifier_regeneration, Regeneration Modifier
+omoshiroikamo:modifier_saturation, Saturation Modifier
+omoshiroikamo:modifier_resistance, Resistance Modifier
+omoshiroikamo:modifier_jump_boost, Jump Boost Modifier
+omoshiroikamo:modifier_fire_resistance, Fire Resistance Modifier
+omoshiroikamo:modifier_luck, Luck Modifier
+omoshiroikamo:modifier_null, Null Modifier
+omoshiroikamo:block_crystal:0, Block of Luminite
+omoshiroikamo:block_crystal:1, Block of Solaris
+omoshiroikamo:block_crystal:2, Block of Abyssal
+omoshiroikamo:block_crystal:3, Block of Aurora
+omoshiroikamo:block_crystal:4, Block of Eclipse
+omoshiroikamo:block_crystal:5, Block of Nebula
+omoshiroikamo:block_crystal:6, Block of Prismatic
+omoshiroikamo:block_crystal:7, Block of Celestial
 omoshiroikamo:crystal:0, Luminite Crystal
 omoshiroikamo:crystal:1, Solaris Crystal
 omoshiroikamo:crystal:2, Abyssal Crystal
@@ -27100,6 +27157,93 @@ omoshiroikamo:crystal:7, Celestial Crystal
 omoshiroikamo:assembler:0, Assembler
 omoshiroikamo:stabilized_ender_pear:0, Stabilized Ender Pearl
 omoshiroikamo:photovoltaic_cell:0, Photovoltaic Cell
+OpenBlocks:ladder, Jaded Ladder
+OpenBlocks:guide, Building Guide
+OpenBlocks:builder_guide, Enhanced Building Guide
+OpenBlocks:elevator:0, Elevator
+OpenBlocks:elevator:1, Elevator
+OpenBlocks:elevator:2, Elevator
+OpenBlocks:elevator:3, Elevator
+OpenBlocks:elevator:4, Elevator
+OpenBlocks:elevator:5, Elevator
+OpenBlocks:elevator:6, Elevator
+OpenBlocks:elevator:7, Elevator
+OpenBlocks:elevator:8, Elevator
+OpenBlocks:elevator:9, Elevator
+OpenBlocks:elevator:10, Elevator
+OpenBlocks:elevator:11, Elevator
+OpenBlocks:elevator:12, Elevator
+OpenBlocks:elevator:13, Elevator
+OpenBlocks:elevator:14, Elevator
+OpenBlocks:elevator:15, Elevator
+OpenBlocks:elevator_rotating:0, Rotating Elevator
+OpenBlocks:elevator_rotating:1, Rotating Elevator
+OpenBlocks:elevator_rotating:2, Rotating Elevator
+OpenBlocks:elevator_rotating:3, Rotating Elevator
+OpenBlocks:elevator_rotating:4, Rotating Elevator
+OpenBlocks:elevator_rotating:5, Rotating Elevator
+OpenBlocks:elevator_rotating:6, Rotating Elevator
+OpenBlocks:elevator_rotating:7, Rotating Elevator
+OpenBlocks:elevator_rotating:8, Rotating Elevator
+OpenBlocks:elevator_rotating:9, Rotating Elevator
+OpenBlocks:elevator_rotating:10, Rotating Elevator
+OpenBlocks:elevator_rotating:11, Rotating Elevator
+OpenBlocks:elevator_rotating:12, Rotating Elevator
+OpenBlocks:elevator_rotating:13, Rotating Elevator
+OpenBlocks:elevator_rotating:14, Rotating Elevator
+OpenBlocks:elevator_rotating:15, Rotating Elevator
+OpenBlocks:heal, Healer
+OpenBlocks:target, Target
+OpenBlocks:grave, Grave
+OpenBlocks:flag, Flag
+OpenBlocks:tank, Tank
+OpenBlocks:trophy, Trophy
+OpenBlocks:beartrap, Bear Trap
+OpenBlocks:sprinkler, Sprinkler
+OpenBlocks:cannon, Item Cannon
+OpenBlocks:vacuumhopper, Vacuum Hopper
+OpenBlocks:sponge, Sponge
+OpenBlocks:bigbutton, Big Button
+OpenBlocks:imaginary:0, Magic Pencil
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:imaginary:1, Magic Crayon
+OpenBlocks:fan, Fan
+OpenBlocks:xpbottler, XP Bottler
+OpenBlocks:village_highlighter, Village Highlighter
+OpenBlocks:path, Path
+OpenBlocks:autoanvil, Auto Anvil
+OpenBlocks:autoenchantmenttable, Auto Enchantment Table
+OpenBlocks:xpdrain, XP Drain
+OpenBlocks:blockbreaker, Block Breaker
+OpenBlocks:blockPlacer, Block Placer
+OpenBlocks:itemDropper, Item Dropper
+OpenBlocks:ropeladder, Rope Ladder
+OpenBlocks:donationStation, Donation Station
+OpenBlocks:paintmixer, Paint Mixer
+OpenBlocks:canvas, Canvas
+OpenBlocks:paintcan, Paint Can
+OpenBlocks:canvasglass, Glass Canvas
+OpenBlocks:projector, Height Map Projector
+OpenBlocks:drawingtable, Drawing Table
+OpenBlocks:sky:0, Sky Block
+OpenBlocks:sky:1, Sky Block
+OpenBlocks:xpshower, XP Shower
+OpenBlocks:goldenegg, Golden Egg
+OpenBlocks:scaffolding, Scaffolding
 OpenBlocks:hangglider, Hang Glider
 OpenBlocks:generic:0, Glider Wing
 OpenBlocks:generic:1, Beam
@@ -27166,6 +27310,10 @@ OpenBlocks:spongeonastick, Sponge
 OpenBlocks:pedometer, Pedometer
 OpenBlocks:epicEraser, Epic Eraser
 OpenBlocks:wrench, Big Metal Bar
+personalspace:personalPortal, Personal Dimension Portal
+personalspace:personalPortal_migration2, Legacy Personal Dimension Portal (UW Migration)
+personalspace:personalPortal_migration3, Legacy Personal Dimension Portal (UW Migration)
+personalspace:personalPortal_migration4, Legacy Personal Dimension Portal (UW Migration)
 randomboubles:ring:0, Miner's Ring
 randomboubles:aerRing:0, Magician's Ring of Aer
 randomboubles:aerRing:1, Archmage's Ring of Aer
@@ -27222,7 +27370,18 @@ RArm:ItemTuberousArmor.Chestplate, Tuberous Chestplate
 RArm:ItemTuberousArmor.Leggings, Tuberous Leggings
 RArm:ItemTuberousArmor.Boots, Tuberous Boots
 RArm:ItemRedstoneArmor.Boots, Redstone Dusted Iron Boots
+RArm:BlockIngotStorage:0, Block of Gelid Enderium
+RArm:BlockIngotStorage:1, Gelid Gem Block
+RArm:BlockRandomThings:0, Lapis Quisque
+RArm:BlockInvisible.Redstone, tile.RArm.invisible.name
+RArm:BlockInvisible.Light, tile.RArm.invisible.name
 RArm:ItemCapacitorAmulet, item.RArm.bauble.capacitor..name
+RIO:tile.remote_interface, Remote Interface
+RIO:tile.remote_inventory, Remote Inventory
+RIO:tile.machine:0, Water Reservoir
+RIO:tile.machine:1, Lava Heater
+RIO:skylight, Skylight
+RIO:intelligentWorkbench, Intelligent Workbench
 RIO:item.chip.location, Location Chip
 RIO:item.chip.transfer:0, Item Transfer Chip
 RIO:item.chip.transfer:1, Fluid Transfer Chip
@@ -27240,6 +27399,35 @@ RIO:item.wireless_transmitter, Wireless Transmitter
 RIO:item.pda, PDA
 RIO:item.remoteAccessor, Remote Accessor
 RIO:item.linker, Linker
+runicdungeons:tile.runicBrick:0, Dungeon Bricks (Unbreakable)
+runicdungeons:tile.runicBrick:1, Mossy Dungeon Bricks (Unbreakable)
+runicdungeons:tile.runicBrick:2, Cracked Dungeon Bricks (Unbreakable)
+runicdungeons:tile.runicBrick:3, Runic Dungeon Bricks (Unbreakable)
+runicdungeons:tile.runicBrick:4, Mossy Runic Dungeon Bricks (Unbreakable)
+runicdungeons:tile.runicBrick:5, Cracked Runic Dungeon Bricks (Unbreakable)
+runicdungeons:tile.demonicBrick:0, Demonic Bricks (Unbreakable)
+runicdungeons:tile.demonicBrick:1, Runic Demonic Bricks (Unbreakable)
+runicdungeons:tile.survivalRunicBrick:0, Dungeon Bricks
+runicdungeons:tile.survivalRunicBrick:1, Mossy Dungeon Bricks
+runicdungeons:tile.survivalRunicBrick:2, Cracked Dungeon Bricks
+runicdungeons:tile.survivalRunicBrick:3, Runic Dungeon Bricks
+runicdungeons:tile.survivalRunicBrick:4, Mossy Runic Dungeon Bricks
+runicdungeons:tile.survivalRunicBrick:5, Cracked Runic Dungeon Bricks
+runicdungeons:tile.survivalDemonicBrick:0, Demonic Bricks
+runicdungeons:tile.survivalDemonicBrick:1, Runic Demonic Bricks
+runicdungeons:tile.obsidianRunicBrick:0, Dungeon Bricks (Obsidian Infused)
+runicdungeons:tile.obsidianRunicBrick:1, Mossy Dungeon Bricks (Obsidian Infused)
+runicdungeons:tile.obsidianRunicBrick:2, Cracked Dungeon Bricks (Obsidian Infused)
+runicdungeons:tile.obsidianRunicBrick:3, Runic Dungeon Bricks (Obsidian Infused)
+runicdungeons:tile.obsidianRunicBrick:4, Mossy Runic Dungeon Bricks (Obsidian Infused)
+runicdungeons:tile.obsidianRunicBrick:5, Cracked Runic Dungeon Bricks (Obsidian Infused)
+runicdungeons:tile.witherRunicBrick:0, Dungeon Bricks (WitherBoss-Proof)
+runicdungeons:tile.witherRunicBrick:1, Mossy Dungeon Bricks (WitherBoss-Proof)
+runicdungeons:tile.witherRunicBrick:2, Cracked Dungeon Bricks (WitherBoss-Proof)
+runicdungeons:tile.witherRunicBrick:3, Runic Dungeon Bricks (WitherBoss-Proof)
+runicdungeons:tile.witherRunicBrick:4, Mossy Runic Dungeon Bricks (WitherBoss-Proof)
+runicdungeons:tile.witherRunicBrick:5, Cracked Runic Dungeon Bricks (WitherBoss-Proof)
+runicdungeons:tile.runicLamp, Runic Lamp (Unbreakable)
 runicdungeons:tile.runicPillar, Runic Pillar (Unbreakable)
 runicdungeons:tile.survivalRunicLamp, Runic Lamp
 runicdungeons:tile.survivalRunicPillar, Runic Pillar
@@ -34580,6 +34768,32 @@ ThermalDynamics:cover:0, Molten Voidmetal Cover
 ThermalDynamics:cover:0, Fairy Block Cover
 ThermalDynamics:cover:0, Pokefennium Block Cover
 ThermalDynamics:cover:0, RedAurum Block Cover
+ThermalDynamics:cover:0, Straw Bale Cover
+ThermalDynamics:cover:0, Rich Soil Cover
+ThermalDynamics:cover:0, Rich Soil Farmland Cover
+ThermalDynamics:cover:0, Organic Compost Cover
+ThermalDynamics:cover:0, Brown Mushroom Colony Cover
+ThermalDynamics:cover:0, Red Mushroom Colony Cover
+ThermalDynamics:cover:0, Wild Cabbage Cover
+ThermalDynamics:cover:0, Tomato Vines Cover
+ThermalDynamics:cover:0, Wild Onions Cover
+ThermalDynamics:cover:0, Wild Carrots Cover
+ThermalDynamics:cover:0, Wild Potatoes Cover
+ThermalDynamics:cover:0, Sea Beet Cover
+ThermalDynamics:cover:0, Carrot Crate Cover
+ThermalDynamics:cover:0, Potato Crate Cover
+ThermalDynamics:cover:0, Beetroot Crate Cover
+ThermalDynamics:cover:0, Cabbage Crate Cover
+ThermalDynamics:cover:0, Tomato Crate Cover
+ThermalDynamics:cover:0, Onion Crate Cover
+ThermalDynamics:cover:0, Bag of Rice Cover
+ThermalDynamics:cover:0, Rice Bale Cover
+ThermalDynamics:cover:0, Safety Net Cover
+ThermalDynamics:cover:0, Rope Cover
+ThermalDynamics:cover:0, Tatami Block Cover
+ThermalDynamics:cover:0, Half Tatami Mat Cover
+ThermalDynamics:cover:0, Canvas Rug Cover
+ThermalDynamics:cover:0, Full Tatami Mat Cover
 ThermalDynamics:cover:0, Nether Wood Cover
 ThermalDynamics:cover:0, Infested Nether Wood Cover
 ThermalDynamics:cover:0, Stripped Nether Wood Cover
@@ -34623,6 +34837,9 @@ ThermalDynamics:cover:0, Legacy Nether Sapling Cover
 ThermalDynamics:cover:0, Witchfire Cypress Sapling Cover
 ThermalDynamics:cover:0, Nether Garden Cover
 ThermalDynamics:cover:0, Glow Flower Cover
+ThermalDynamics:cover:0, Tainted Log Cover
+ThermalDynamics:cover:0, Frozen Cobblestone Cover
+ThermalDynamics:cover:0, Cobbedstone Cover
 ThermalDynamics:cover:0, Torch Cover
 ThermalDynamics:cover:0, Torch Cover
 ThermalDynamics:cover:0, Breathable Air Cover
@@ -35737,6 +35954,7 @@ ThermalDynamics:cover:0, Wide Mesh Filter Cover
 ThermalDynamics:cover:0, Slat Mesh Filter Cover
 ThermalDynamics:cover:0, Mesh Filter Cover
 ThermalDynamics:cover:0, Fine Mesh Filter Cover
+ThermalDynamics:cover:0, Gem Altar Cover
 ThermalDynamics:cover:0, Heavenly Block Cover
 ThermalDynamics:cover:0, Compressed Cobblestone Cover
 ThermalDynamics:cover:0, Double Compressed Cobblestone Cover
@@ -35840,6 +36058,14 @@ ThermalDynamics:cover:0, Border Stone Cover
 ThermalDynamics:cover:0, Border Stone (Alternate) Cover
 ThermalDynamics:cover:0, Gravel Road Cover
 ThermalDynamics:cover:0, Carved 'Eminence' Stone Cover
+ThermalDynamics:cover:0, Transfer Pipe Cover
+ThermalDynamics:cover:0, Crossover Pipe Cover
+ThermalDynamics:cover:0, Sorting Pipe Cover
+ThermalDynamics:cover:0, Mod Sorting Pipe Cover
+ThermalDynamics:cover:0, Rationing Pipe Cover
+ThermalDynamics:cover:0, Hyper-Rationing Pipe Cover
+ThermalDynamics:cover:0, Energy Pipe Cover
+ThermalDynamics:cover:0, Energy Extraction Pipe Cover
 ThermalDynamics:cover:0, Void Quarry World Hole Upgrade Cover
 ThermalDynamics:cover:0, Void Quarry Silk Touch Upgrade Cover
 ThermalDynamics:cover:0, Void Quarry Fluid Pump Upgrade Cover
@@ -36468,7 +36694,69 @@ TMechworks:MeshFilter:1, Wide Mesh Filter
 TMechworks:MeshFilter:2, Slat Mesh Filter
 TMechworks:MeshFilter:3, Mesh Filter
 TMechworks:MeshFilter:4, Fine Mesh Filter
-trumpetskeleton:trumpet, Trumpet
+tonigems:guide_book, Jeweler's Ledger
+tonigems:gem_altar, Gem Altar
+tonigems:socket_chisel, Socket Chisel
+tonigems:emberstone_cracked, Cracked Emberstone
+tonigems:emberstone_cut, Cut Emberstone
+tonigems:emberstone_polished, Polished Emberstone
+tonigems:emberstone_radiant, Radiant Emberstone
+tonigems:emberstone_exalted, Exalted Emberstone
+tonigems:frostcore_cracked, Cracked Frostcore
+tonigems:frostcore_cut, Cut Frostcore
+tonigems:frostcore_polished, Polished Frostcore
+tonigems:frostcore_radiant, Radiant Frostcore
+tonigems:frostcore_exalted, Exalted Frostcore
+tonigems:stormheart_cracked, Cracked Stormheart
+tonigems:stormheart_cut, Cut Stormheart
+tonigems:stormheart_polished, Polished Stormheart
+tonigems:stormheart_radiant, Radiant Stormheart
+tonigems:stormheart_exalted, Exalted Stormheart
+tonigems:bloodgarnet_cracked, Cracked Bloodgarnet
+tonigems:bloodgarnet_cut, Cut Bloodgarnet
+tonigems:bloodgarnet_polished, Polished Bloodgarnet
+tonigems:bloodgarnet_radiant, Radiant Bloodgarnet
+tonigems:bloodgarnet_exalted, Exalted Bloodgarnet
+tonigems:voidshard_cracked, Cracked Voidshard
+tonigems:voidshard_cut, Cut Voidshard
+tonigems:voidshard_polished, Polished Voidshard
+tonigems:voidshard_radiant, Radiant Voidshard
+tonigems:voidshard_exalted, Exalted Voidshard
+tonigems:sunstone_cracked, Cracked Sunstone
+tonigems:sunstone_cut, Cut Sunstone
+tonigems:sunstone_polished, Polished Sunstone
+tonigems:sunstone_radiant, Radiant Sunstone
+tonigems:sunstone_exalted, Exalted Sunstone
+tonigems:verdant_jade_cracked, Cracked Verdant Jade
+tonigems:verdant_jade_cut, Cut Verdant Jade
+tonigems:verdant_jade_polished, Polished Verdant Jade
+tonigems:verdant_jade_radiant, Radiant Verdant Jade
+tonigems:verdant_jade_exalted, Exalted Verdant Jade
+tonigems:titan_onyx_cracked, Cracked Titan Onyx
+tonigems:titan_onyx_cut, Cut Titan Onyx
+tonigems:titan_onyx_polished, Polished Titan Onyx
+tonigems:titan_onyx_radiant, Radiant Titan Onyx
+tonigems:titan_onyx_exalted, Exalted Titan Onyx
+tonigems:zephyr_opal_cracked, Cracked Zephyr Opal
+tonigems:zephyr_opal_cut, Cut Zephyr Opal
+tonigems:zephyr_opal_polished, Polished Zephyr Opal
+tonigems:zephyr_opal_radiant, Radiant Zephyr Opal
+tonigems:zephyr_opal_exalted, Exalted Zephyr Opal
+tonigems:nightveil_cracked, Cracked Nightveil
+tonigems:nightveil_cut, Cut Nightveil
+tonigems:nightveil_polished, Polished Nightveil
+tonigems:nightveil_radiant, Radiant Nightveil
+tonigems:nightveil_exalted, Exalted Nightveil
+tonigems:tide_aquamarine_cracked, Cracked Tide Aquamarine
+tonigems:tide_aquamarine_cut, Cut Tide Aquamarine
+tonigems:tide_aquamarine_polished, Polished Tide Aquamarine
+tonigems:tide_aquamarine_radiant, Radiant Tide Aquamarine
+tonigems:tide_aquamarine_exalted, Exalted Tide Aquamarine
+tonigems:celestite_cracked, Cracked Celestite
+tonigems:celestite_cut, Cut Celestite
+tonigems:celestite_polished, Polished Celestite
+tonigems:celestite_radiant, Radiant Celestite
+tonigems:celestite_exalted, Exalted Celestite
 utilitiesinexcess:heavenly_block, Heavenly Block
 utilitiesinexcess:compressed_cobblestone:0, Compressed Cobblestone
 utilitiesinexcess:compressed_cobblestone:1, Double Compressed Cobblestone
@@ -36632,6 +36920,21 @@ utilitiesinexcess:decorative_block:8, Border Stone
 utilitiesinexcess:decorative_block:9, Border Stone (Alternate)
 utilitiesinexcess:decorative_block:10, Gravel Road
 utilitiesinexcess:decorative_block:11, Carved 'Eminence' Stone
+utilitiesinexcess:transfer_pipe:0, Transfer Pipe
+utilitiesinexcess:transfer_pipe:1, Crossover Pipe
+utilitiesinexcess:transfer_pipe:2, Filter Pipe
+utilitiesinexcess:transfer_pipe:3, Sorting Pipe
+utilitiesinexcess:transfer_pipe:4, Mod Sorting Pipe
+utilitiesinexcess:transfer_pipe:5, Rationing Pipe
+utilitiesinexcess:transfer_pipe:6, Hyper-Rationing Pipe
+utilitiesinexcess:transfer_pipe:7, Energy Pipe
+utilitiesinexcess:transfer_pipe:8, Energy Extraction Pipe
+utilitiesinexcess:transfer_node:0, Transfer Node (Items)
+utilitiesinexcess:transfer_node:1, Transfer Node (Liquids)
+utilitiesinexcess:transfer_node_energy:0, Transfer Node (Energy)
+utilitiesinexcess:transfer_node_energy:1, Transfer Node (Hyper Energy)
+utilitiesinexcess:retrieval_node:0, Retrieval Node (Items)
+utilitiesinexcess:retrieval_node:1, Retrieval Node (Liquids)
 utilitiesinexcess:chandelier:0, Chandelier
 utilitiesinexcess:chandelier:1, Rustic Chandelier
 utilitiesinexcess:chandelier:2, Redstone Chandelier
@@ -36684,6 +36987,17 @@ utilitiesinexcess:ender_lotus_seed, Ender-Lotus Seed
 utilitiesinexcess:xray_glasses, X-Ray Glasses
 utilitiesinexcess:block_analyzer, Block Analyzer
 utilitiesinexcess:glove, Glove
+utilitiesinexcess:transfer_upgrade:0, Speed Upgrade
+utilitiesinexcess:transfer_upgrade:1, Item Filter
+utilitiesinexcess:transfer_upgrade:2, World Interaction Upgrade
+utilitiesinexcess:transfer_upgrade:3, Stack Upgrade
+utilitiesinexcess:transfer_upgrade:4, Creative Upgrade
+utilitiesinexcess:transfer_upgrade:5, Ender Transmitter
+utilitiesinexcess:transfer_upgrade:6, Ender Receiver
+utilitiesinexcess:transfer_upgrade:7, Depth-First Search Upgrade
+utilitiesinexcess:transfer_upgrade:8, Breadth-First Search Upgrade
+utilitiesinexcess:transfer_upgrade:9, Pseudo Round Robin Upgrade
+utilitiesinexcess:transfer_upgrade:10, Advanced Item Filter
 utilitiesinexcess:chunchunmaru, Chunchunmaru
 utilitiesinexcess:capacity_upgrade, Filing Cabinet Capacity Upgrade
 utilitiesinexcess:paint_roller, Paint Roller

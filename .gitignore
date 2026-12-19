@@ -26,6 +26,8 @@ mods/.cache/
 mods/memory_repo/
 *.bak
 *.tmp
+*.disabled
+*.screenshots
 
 # Personal client settings
 optionsof.txt
@@ -41,7 +43,6 @@ hotbar.nbt
 shaderpacks/
 
 # Launcher and OS junk
-instance.cfg
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -57,3 +58,4 @@ coretweaks/
 natives/
 wayfarmap/
 fonts/
+.packignore
